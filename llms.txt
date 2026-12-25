@@ -10,6 +10,7 @@
 - Privacy Choices: https://pocketmoney.siangchi.com/privacy-choices/
 - Delete Account Guide: https://pocketmoney.siangchi.com/delete-account/
 - App Store: https://apps.apple.com/app/id6783416910
+- Developer Homepage: https://siangchi.com/
 - Contact: support@siangchi.com
 
 ## Core Facts

@@ -3,15 +3,18 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>資料選擇權 - PocketMoney Family</title>
-    <meta name="description" content="PocketMoney Family 使用者資料選擇權與權利說明。">
+    <title>資料選擇權 - 家庭零用錢管家 · Allowance Family</title>
+    <meta name="description" content="Allowance Family（家庭零用錢管家）使用者資料選擇權、螢幕時間權限管理與刪除請求說明。">
     <meta name="apple-itunes-app" content="app-id=6783416910">
+    <link rel="icon" type="image/png" href="../assets/images/favicon.png">
     <script>
       try {
+        const queryLang = new URLSearchParams(window.location.search).get("lang");
         const savedLanguage = localStorage.getItem("pocketmoneyfamily-language");
-        if (savedLanguage === "en" || savedLanguage === "zh") {
-          document.documentElement.dataset.lang = savedLanguage;
-          document.documentElement.lang = savedLanguage === "en" ? "en" : "zh-Hant";
+        const lang = (queryLang === "en" || queryLang === "zh") ? queryLang : savedLanguage;
+        if (lang === "en" || lang === "zh") {
+          document.documentElement.dataset.lang = lang;
+          document.documentElement.lang = lang === "en" ? "en" : "zh-Hant";
         }
       } catch (_) {}
     </script>
@@ -23,62 +26,65 @@
       <div class="shell">
         <header class="topbar">
           <a class="brand" href="../">
-            <div class="brand-mark">PF</div>
+            <img class="brand-icon" src="../assets/images/app-icon.png" alt="Allowance Family App Icon" width="42" height="42">
             <div class="brand-text">
-              <strong>PocketMoney Family</strong>
+              <strong data-lang-block="zh">家庭零用錢管家</strong>
+              <strong data-lang-block="en">Allowance Family</strong>
               <span data-lang-block="zh">資料選擇權</span>
-              <span data-lang-block="en">Privacy choices</span>
+              <span data-lang-block="en">Privacy Choices</span>
             </div>
           </a>
-          <nav class="nav" aria-label="主要導覽">
-            <a href="../" data-lang-block="zh">首頁</a>
-            <a href="../privacy/" data-lang-block="zh">隱私權政策</a>
-            <a href="../privacy-choices/" data-lang-block="zh" aria-current="page">資料選擇權</a>
-            <a href="../delete-account/" data-lang-block="zh">刪除帳號</a>
-            <a href="../support/" data-lang-block="zh">支援</a>
-            <a href="../" data-lang-block="en">Home</a>
-            <a href="../privacy/" data-lang-block="en">Privacy Policy</a>
-            <a href="../privacy-choices/" data-lang-block="en" aria-current="page">Privacy Choices</a>
-            <a href="../delete-account/" data-lang-block="en">Delete Account</a>
-            <a href="../support/" data-lang-block="en">Support</a>
-          </nav>
-          <div class="lang-toggle" role="group" aria-label="Language switch">
-            <button type="button" data-lang-switch="zh">中文</button>
-            <button type="button" data-lang-switch="en">English</button>
+          <div class="topbar-right">
+            <nav class="nav" aria-label="主要導覽">
+              <a href="../" data-lang-block="zh">首頁</a>
+              <a href="../privacy/" data-lang-block="zh">隱私權政策</a>
+              <a href="../privacy-choices/" data-lang-block="zh" aria-current="page">資料選擇權</a>
+              <a href="../delete-account/" data-lang-block="zh">刪除帳號</a>
+              <a href="../support/" data-lang-block="zh">支援</a>
+              <a href="../" data-lang-block="en">Home</a>
+              <a href="../privacy/" data-lang-block="en">Privacy Policy</a>
+              <a href="../privacy-choices/" data-lang-block="en" aria-current="page">Privacy Choices</a>
+              <a href="../delete-account/" data-lang-block="en">Delete Account</a>
+              <a href="../support/" data-lang-block="en">Support</a>
+            </nav>
+            <div class="lang-toggle" role="group" aria-label="Language switch">
+              <button type="button" data-lang-switch="zh">中文</button>
+              <button type="button" data-lang-switch="en">English</button>
+            </div>
           </div>
         </header>
 
         <main>
-          <section class="hero">
-            <div class="hero-copy">
+          <section class="page-hero">
+            <div>
               <div class="eyebrow" data-lang-block="zh">資料選擇權</div>
-              <div class="eyebrow" data-lang-block="en">Privacy choices</div>
+              <div class="eyebrow" data-lang-block="en">Privacy Choices</div>
               <h1 data-lang-block="zh">資料選擇權與使用者權利</h1>
               <h1 data-lang-block="en">Privacy choices and user rights</h1>
               <p data-lang-block="zh">
-                這個頁面用來說明你可以如何管理自己的資料、刪除帳號，以及如何聯絡我們處理隱私權要求。
+                本頁說明你在 Allowance Family（家庭零用錢管家）中如何檢視、修改、關閉螢幕時間管理或刪除家庭資料，以及如何聯繫我們處理隱私權請求。
               </p>
               <p data-lang-block="en">
-                This page explains how you can manage your data, delete your account, and contact us about privacy requests.
+                This page explains how you can view, edit, turn off Screen Time controls, or delete family records in Allowance Family, and how to contact us for privacy requests.
               </p>
               <p class="language-note" data-lang-block="en">English view. Traditional Chinese is the primary language of this site.</p>
             </div>
             <div class="hero-panel">
               <div class="stat" data-lang-block="zh">
-                <strong>帳號刪除</strong>
-                <span>可以在 App 內提出刪除請求。</span>
+                <strong>隨時修改與刪除</strong>
+                <span>家長可在 App 內檢視、調整或刪除規則、交易紀錄與小孩檔案。</span>
               </div>
               <div class="stat" data-lang-block="en">
-                <strong>Account deletion</strong>
-                <span>You can submit a deletion request in the app.</span>
+                <strong>Edit or delete anytime</strong>
+                <span>Parents can view, update, or remove rules, transactions, and child profiles inside the app.</span>
               </div>
               <div class="stat" data-lang-block="zh">
-                <strong>資料管理</strong>
-                <span>可檢視、修改、刪除家庭內的管理資料。</span>
+                <strong>權限自主開關</strong>
+                <span>螢幕時間管理（Family Controls）與推播通知皆可隨時於 App 或 iOS 系統設定關閉。</span>
               </div>
               <div class="stat" data-lang-block="en">
-                <strong>Data management</strong>
-                <span>You can view, edit, and delete family management data.</span>
+                <strong>Permission control</strong>
+                <span>Screen Time management (Family Controls) and push notifications can be turned off anytime in the app or iOS Settings.</span>
               </div>
             </div>
           </section>
@@ -86,31 +92,31 @@
           <section class="section">
             <div class="grid two">
               <article class="card">
-                <h3 data-lang-block="zh">你可以做什麼</h3>
-                <h3 data-lang-block="en">What you can do</h3>
+                <h3 data-lang-block="zh">你可以行使的選擇權</h3>
+                <h3 data-lang-block="en">Your choices</h3>
                 <ul data-lang-block="zh">
-                  <li>要求刪除帳號與資料。</li>
-                  <li>聯絡支援確認刪除進度。</li>
-                  <li>檢視家長與家庭內的管理資料。</li>
+                  <li><strong>檢視與更正</strong>：隨時於家長端檢視或修改家庭規則、孩子名稱、PIN 與交易紀錄。</li>
+                  <li><strong>管理螢幕時間與通知</strong>：隨時關閉特定孩子的螢幕時間管理、移除免確認排程，或在 iOS「設定」撤銷推播與螢幕時間授權。</li>
+                  <li><strong>完整刪除資料</strong>：可於 App 內刪除個別小孩資料或整個家長帳號（見<a href="../delete-account/">刪除帳號說明</a>）。</li>
                 </ul>
                 <ul data-lang-block="en">
-                  <li>Request account and data deletion.</li>
-                  <li>Contact support to check deletion progress.</li>
-                  <li>Check parent and family management data.</li>
+                  <li><strong>Access &amp; correction</strong>: Review or edit family rules, child names, PINs, and transaction records anytime in Parent Mode.</li>
+                  <li><strong>Manage Screen Time &amp; notifications</strong>: Turn off Screen Time management or auto-approval schedules for any child, or revoke notification/Screen Time permissions in iOS Settings.</li>
+                  <li><strong>Full deletion</strong>: Delete an individual child profile or your entire parent account inside the app (see <a href="../delete-account/">Delete Account</a>).</li>
                 </ul>
               </article>
               <article class="card">
-                <h3 data-lang-block="zh">我們會如何處理</h3>
-                <h3 data-lang-block="en">How we handle it</h3>
+                <h3 data-lang-block="zh">我們的處理原則</h3>
+                <h3 data-lang-block="en">How we handle requests</h3>
                 <ul data-lang-block="zh">
-                  <li>依 App 內流程或支援請求處理刪除。</li>
-                  <li>清理對應的 Firebase Auth / Firestore / 相關關聯資料。</li>
-                  <li>若有法律或稽核需求，會在正式政策中說明保留範圍。</li>
+                  <li>App 內提交的帳號或小孩資料刪除請求會即時清理 Firebase Authentication、Cloud Firestore、螢幕時間策略與推播 Token。</li>
+                  <li>本 App 不從事跨 App 廣告追蹤，亦不向第三方出售使用者資料。</li>
+                  <li>透過 Email 提出的隱私權查詢或人工刪除協助，我們將於確認帳號身分後儘速處理並回覆。</li>
                 </ul>
                 <ul data-lang-block="en">
-                  <li>We process deletion through the app flow or a support request.</li>
-                  <li>We clean up related Firebase Auth, Firestore, and linked records.</li>
-                  <li>If there are legal or audit requirements, the final policy will explain retention scope.</li>
+                  <li>In-app deletion requests immediately clean up Firebase Authentication, Cloud Firestore, Screen Time policies, and push tokens.</li>
+                  <li>Allowance Family does not perform cross-app ad tracking or sell user data to third parties.</li>
+                  <li>Email privacy inquiries or manual deletion requests are handled promptly after verifying account ownership.</li>
                 </ul>
               </article>
             </div>
@@ -121,21 +127,20 @@
               <h3 data-lang-block="zh">聯絡我們</h3>
               <h3 data-lang-block="en">Contact us</h3>
               <p data-lang-block="zh">
-                如需提交資料刪除或其他隱私權請求，請寄信到
-                <a href="mailto:willsbormac@gmail.com">willsbormac@gmail.com</a>。
+                如需提出資料查詢、更正或刪除請求，請寄信至 <a href="mailto:willsbormac@gmail.com">willsbormac@gmail.com</a>。
               </p>
               <p data-lang-block="en">
-                To submit a data deletion request or other privacy request, email
-                <a href="mailto:willsbormac@gmail.com">willsbormac@gmail.com</a>.
+                To submit a data access, correction, or deletion request, email <a href="mailto:willsbormac@gmail.com">willsbormac@gmail.com</a>.
               </p>
             </div>
           </section>
         </main>
+
         <footer class="footer">
-          <p data-lang-block="zh">版本：1.0.0 · 最後更新：2026-06-22。</p>
-          <p data-lang-block="en">Version 1.0.0 · Last updated: 2026-06-22.</p>
-          <p data-lang-block="zh">本頁內容可能會不定期更新，恕不另行通知；請以網站最新版本為準。</p>
-          <p data-lang-block="en">This page may be updated from time to time without prior notice; please refer to the latest version on this site.</p>
+          <p data-lang-block="zh">© 2026 Allowance Family（家庭零用錢管家） · 版本：1.6 · 最後更新：2026-12-25。</p>
+          <p data-lang-block="en">© 2026 Allowance Family · Version 1.6 · Last updated: 2026-12-25.</p>
+          <p data-lang-block="zh">本頁內容可能會隨版本不定期更新，請以網站最新版本為準。</p>
+          <p data-lang-block="en">This page may be updated from time to time; please refer to the latest published version.</p>
         </footer>
       </div>
     </div>

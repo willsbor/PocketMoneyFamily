@@ -3,15 +3,18 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>刪除帳號 - PocketMoney Family</title>
-    <meta name="description" content="PocketMoney Family 帳號刪除與資料刪除說明。">
+    <title>刪除帳號 - 家庭零用錢管家 · Allowance Family</title>
+    <meta name="description" content="Allowance Family（家庭零用錢管家）帳號刪除與小孩資料刪除步驟說明。">
     <meta name="apple-itunes-app" content="app-id=6783416910">
+    <link rel="icon" type="image/png" href="../assets/images/favicon.png">
     <script>
       try {
+        const queryLang = new URLSearchParams(window.location.search).get("lang");
         const savedLanguage = localStorage.getItem("pocketmoneyfamily-language");
-        if (savedLanguage === "en" || savedLanguage === "zh") {
-          document.documentElement.dataset.lang = savedLanguage;
-          document.documentElement.lang = savedLanguage === "en" ? "en" : "zh-Hant";
+        const lang = (queryLang === "en" || queryLang === "zh") ? queryLang : savedLanguage;
+        if (lang === "en" || lang === "zh") {
+          document.documentElement.dataset.lang = lang;
+          document.documentElement.lang = lang === "en" ? "en" : "zh-Hant";
         }
       } catch (_) {}
     </script>
@@ -23,64 +26,65 @@
       <div class="shell">
         <header class="topbar">
           <a class="brand" href="../">
-            <div class="brand-mark">PF</div>
+            <img class="brand-icon" src="../assets/images/app-icon.png" alt="Allowance Family App Icon" width="42" height="42">
             <div class="brand-text">
-              <strong>PocketMoney Family</strong>
+              <strong data-lang-block="zh">家庭零用錢管家</strong>
+              <strong data-lang-block="en">Allowance Family</strong>
               <span data-lang-block="zh">刪除帳號</span>
-              <span data-lang-block="en">Delete account</span>
+              <span data-lang-block="en">Delete Account</span>
             </div>
           </a>
-          <nav class="nav" aria-label="主要導覽">
-            <a href="../" data-lang-block="zh">首頁</a>
-            <a href="../privacy/" data-lang-block="zh">隱私權政策</a>
-            <a href="../privacy-choices/" data-lang-block="zh">資料選擇權</a>
-            <a href="../delete-account/" data-lang-block="zh" aria-current="page">刪除帳號</a>
-            <a href="../support/" data-lang-block="zh">支援</a>
-            <a href="../" data-lang-block="en">Home</a>
-            <a href="../privacy/" data-lang-block="en">Privacy Policy</a>
-            <a href="../privacy-choices/" data-lang-block="en">Privacy Choices</a>
-            <a href="../delete-account/" data-lang-block="en" aria-current="page">Delete Account</a>
-            <a href="../support/" data-lang-block="en">Support</a>
-          </nav>
-          <div class="lang-toggle" role="group" aria-label="Language switch">
-            <button type="button" data-lang-switch="zh">中文</button>
-            <button type="button" data-lang-switch="en">English</button>
+          <div class="topbar-right">
+            <nav class="nav" aria-label="主要導覽">
+              <a href="../" data-lang-block="zh">首頁</a>
+              <a href="../privacy/" data-lang-block="zh">隱私權政策</a>
+              <a href="../privacy-choices/" data-lang-block="zh">資料選擇權</a>
+              <a href="../delete-account/" data-lang-block="zh" aria-current="page">刪除帳號</a>
+              <a href="../support/" data-lang-block="zh">支援</a>
+              <a href="../" data-lang-block="en">Home</a>
+              <a href="../privacy/" data-lang-block="en">Privacy Policy</a>
+              <a href="../privacy-choices/" data-lang-block="en">Privacy Choices</a>
+              <a href="../delete-account/" data-lang-block="en" aria-current="page">Delete Account</a>
+              <a href="../support/" data-lang-block="en">Support</a>
+            </nav>
+            <div class="lang-toggle" role="group" aria-label="Language switch">
+              <button type="button" data-lang-switch="zh">中文</button>
+              <button type="button" data-lang-switch="en">English</button>
+            </div>
           </div>
         </header>
 
         <main>
-          <section class="hero">
-            <div class="hero-copy">
+          <section class="page-hero">
+            <div>
               <div class="eyebrow" data-lang-block="zh">帳號刪除</div>
-              <div class="eyebrow" data-lang-block="en">Delete account</div>
-              <h1 data-lang-block="zh">帳號刪除與資料刪除說明</h1>
+              <div class="eyebrow" data-lang-block="en">Delete Account</div>
+              <h1 data-lang-block="zh">帳號與資料刪除說明</h1>
               <h1 data-lang-block="en">Account and data deletion</h1>
               <p data-lang-block="zh">
-                如果你想移除 PocketMoney Family 帳號與相關資料，可以透過 App 內的設定頁面進行刪除。
-                刪除完成後，App 會回到登入畫面。
+                你可以隨時在 Allowance Family（家庭零用錢管家）App 內刪除個別小孩檔案或完整家長帳號。刪除完成後，App 會自動登出並回到歡迎畫面。
               </p>
               <p data-lang-block="en">
-                If you want to remove your PocketMoney Family account and related data, you can do so from the app settings.
-                After deletion, the app returns to the sign-in screen.
+                You can delete an individual child profile or your entire parent account directly inside Allowance Family at any time. Once completed, the app signs out and returns to the welcome screen.
               </p>
               <p class="language-note" data-lang-block="en">English view. Traditional Chinese is the primary language of this site.</p>
             </div>
             <div class="hero-panel">
               <div class="stat" data-lang-block="zh">
-                <strong>刪除入口</strong>
-                <span>App 內設定頁的「刪除此小孩與所有資料」或帳號刪除。</span>
+                <strong>刪除前置提醒（1.6 螢幕時間）</strong>
+                <span>若孩子裝置已開啟螢幕時間管理，請先於家長端關閉管理並同步解除限制，再刪除帳號或移除 App。</span>
               </div>
               <div class="stat" data-lang-block="en">
-                <strong>Deletion entry</strong>
-                <span>The in-app settings page includes account deletion and delete-child-with-all-data actions.</span>
+                <strong>Before deleting (1.6 Screen Time)</strong>
+                <span>If Screen Time management is active on a child's device, turn it off and sync the child device first so app shields are cleanly removed.</span>
               </div>
               <div class="stat" data-lang-block="zh">
-                <strong>處理結果</strong>
-                <span>帳號、家庭關聯與相關記錄會一起處理。</span>
+                <strong>刪除範圍</strong>
+                <span>帳號、家庭群組關聯、交易紀錄、規則、螢幕時間策略、兌換紀錄與推播 Token 會一併清理。</span>
               </div>
               <div class="stat" data-lang-block="en">
-                <strong>Result</strong>
-                <span>The account, family links, and related records are processed together.</span>
+                <strong>What is removed</strong>
+                <span>Your account, family links, transactions, rules, Screen Time policies, redemption history, and push notification tokens.</span>
               </div>
             </div>
           </section>
@@ -88,33 +92,33 @@
           <section class="section">
             <div class="grid two">
               <article class="card">
-                <h3 data-lang-block="zh">如何刪除</h3>
-                <h3 data-lang-block="en">How to delete</h3>
-                <ul data-lang-block="zh">
-                  <li>打開 App。</li>
-                  <li>進入設定或帳號管理頁。</li>
-                  <li>選擇刪除帳號或刪除小孩與所有資料。</li>
-                  <li>依提示完成確認。</li>
-                </ul>
-                <ul data-lang-block="en">
-                  <li>Open the app.</li>
-                  <li>Go to settings or account management.</li>
-                  <li>Choose account deletion or delete child with all data.</li>
-                  <li>Follow the prompts to confirm.</li>
-                </ul>
+                <h3 data-lang-block="zh">如何於 App 內刪除</h3>
+                <h3 data-lang-block="en">How to delete in the app</h3>
+                <ol data-lang-block="zh">
+                  <li>以家長身分開啟 Allowance Family（家庭零用錢管家）。</li>
+                  <li>若曾開啟螢幕時間管理，先至「螢幕時間管理」關閉並確認小孩裝置已同步解除限制。</li>
+                  <li>進入「帳號設定」選擇刪除帳號，或進入個別小孩資料頁選擇「刪除此小孩與所有資料」。</li>
+                  <li>依照畫面確認提示完成驗證即可立即刪除。</li>
+                </ol>
+                <ol data-lang-block="en">
+                  <li>Open Allowance Family signed in as a parent.</li>
+                  <li>If Screen Time management was enabled, turn it off in Screen Time Management and sync the child device first.</li>
+                  <li>Open Account Settings to delete your parent account, or open a child's detail page to delete that child and all their records.</li>
+                  <li>Confirm the deletion prompt to remove the data immediately.</li>
+                </ol>
               </article>
               <article class="card">
-                <h3 data-lang-block="zh">刪除後會發生什麼事</h3>
+                <h3 data-lang-block="zh">刪除後的處理結果</h3>
                 <h3 data-lang-block="en">What happens next</h3>
                 <ul data-lang-block="zh">
-                  <li>帳號將從系統中移除或標記為已刪除。</li>
-                  <li>相關家庭資料與交易資料會依後端流程清理。</li>
-                  <li>App 介面會回到登入畫面。</li>
+                  <li>家長身分驗證帳號與家庭群組關聯將由後端正式移除。</li>
+                  <li>對應的小孩檔案、交易明細、自訂規則、螢幕時間排程與兌換紀錄將一併刪除且無法復原。</li>
+                  <li>裝置上的推播通知 Token 與本機快取快照會同步清除，畫面返回登入頁。</li>
                 </ul>
                 <ul data-lang-block="en">
-                  <li>The account is removed from the system or marked as deleted.</li>
-                  <li>Related family and transaction data is cleaned up by the backend flow.</li>
-                  <li>The app returns to the sign-in screen.</li>
+                  <li>Your authentication record and family group membership are permanently removed by the backend.</li>
+                  <li>Associated child profiles, transactions, custom rules, Screen Time schedules, and redemption records are permanently deleted.</li>
+                  <li>Push notification tokens and local widget snapshots are cleared, and the app returns to the sign-in screen.</li>
                 </ul>
               </article>
             </div>
@@ -122,24 +126,23 @@
 
           <section class="section">
             <div class="note">
-              <h3 data-lang-block="zh">如果刪除遇到問題</h3>
-              <h3 data-lang-block="en">If deletion fails</h3>
+              <h3 data-lang-block="zh">無法在 App 內完成刪除時</h3>
+              <h3 data-lang-block="en">If you cannot complete deletion in the app</h3>
               <p data-lang-block="zh">
-                請聯絡 <a href="mailto:willsbormac@gmail.com">willsbormac@gmail.com</a>，並提供你的登入 email 與發生時間，
-                方便我們確認後端刪除流程是否成功。
+                請寄信至 <a href="mailto:willsbormac@gmail.com">willsbormac@gmail.com</a>，並提供你的家長登入 Email 與操作時間，我們將協助確認並完成帳號與關聯資料清理。
               </p>
               <p data-lang-block="en">
-                Please email <a href="mailto:willsbormac@gmail.com">willsbormac@gmail.com</a> with your sign-in email and the time of the issue,
-                so we can check whether the backend deletion flow completed successfully.
+                Email <a href="mailto:willsbormac@gmail.com">willsbormac@gmail.com</a> with your parent sign-in email and approximate timestamp so we can verify and complete the deletion for you.
               </p>
             </div>
           </section>
         </main>
+
         <footer class="footer">
-          <p data-lang-block="zh">版本：1.0.0 · 最後更新：2026-06-22。</p>
-          <p data-lang-block="en">Version 1.0.0 · Last updated: 2026-06-22.</p>
-          <p data-lang-block="zh">本頁內容可能會不定期更新，恕不另行通知；請以網站最新版本為準。</p>
-          <p data-lang-block="en">This page may be updated from time to time without prior notice; please refer to the latest version on this site.</p>
+          <p data-lang-block="zh">© 2026 Allowance Family（家庭零用錢管家） · 版本：1.6 · 最後更新：2026-12-25。</p>
+          <p data-lang-block="en">© 2026 Allowance Family · Version 1.6 · Last updated: 2026-12-25.</p>
+          <p data-lang-block="zh">本頁內容可能會隨版本不定期更新，請以網站最新版本為準。</p>
+          <p data-lang-block="en">This page may be updated from time to time; please refer to the latest published version.</p>
         </footer>
       </div>
     </div>

@@ -3,15 +3,18 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>支援 - PocketMoney Family</title>
-    <meta name="description" content="PocketMoney Family 支援資訊與聯絡方式。">
+    <title>支援中心 - 家庭零用錢管家 · Allowance Family</title>
+    <meta name="description" content="Allowance Family（家庭零用錢管家）使用支援、1.6 螢幕時間設定常見問題與客服聯絡方式。">
     <meta name="apple-itunes-app" content="app-id=6783416910">
+    <link rel="icon" type="image/png" href="../assets/images/favicon.png">
     <script>
       try {
+        const queryLang = new URLSearchParams(window.location.search).get("lang");
         const savedLanguage = localStorage.getItem("pocketmoneyfamily-language");
-        if (savedLanguage === "en" || savedLanguage === "zh") {
-          document.documentElement.dataset.lang = savedLanguage;
-          document.documentElement.lang = savedLanguage === "en" ? "en" : "zh-Hant";
+        const lang = (queryLang === "en" || queryLang === "zh") ? queryLang : savedLanguage;
+        if (lang === "en" || lang === "zh") {
+          document.documentElement.dataset.lang = lang;
+          document.documentElement.lang = lang === "en" ? "en" : "zh-Hant";
         }
       } catch (_) {}
     </script>
@@ -23,114 +26,165 @@
       <div class="shell">
         <header class="topbar">
           <a class="brand" href="../">
-            <div class="brand-mark">PF</div>
+            <img class="brand-icon" src="../assets/images/app-icon.png" alt="Allowance Family App Icon" width="42" height="42">
             <div class="brand-text">
-              <strong>PocketMoney Family</strong>
+              <strong data-lang-block="zh">家庭零用錢管家</strong>
+              <strong data-lang-block="en">Allowance Family</strong>
               <span data-lang-block="zh">支援中心</span>
               <span data-lang-block="en">Support center</span>
             </div>
           </a>
-          <nav class="nav" aria-label="主要導覽">
-            <a href="../" data-lang-block="zh">首頁</a>
-            <a href="../privacy/" data-lang-block="zh">隱私權政策</a>
-            <a href="../privacy-choices/" data-lang-block="zh">資料選擇權</a>
-            <a href="../delete-account/" data-lang-block="zh">刪除帳號</a>
-            <a href="../support/" data-lang-block="zh" aria-current="page">支援</a>
-            <a href="../" data-lang-block="en">Home</a>
-            <a href="../privacy/" data-lang-block="en">Privacy Policy</a>
-            <a href="../privacy-choices/" data-lang-block="en">Privacy Choices</a>
-            <a href="../delete-account/" data-lang-block="en">Delete Account</a>
-            <a href="../support/" data-lang-block="en" aria-current="page">Support</a>
-          </nav>
-          <div class="lang-toggle" role="group" aria-label="Language switch">
-            <button type="button" data-lang-switch="zh">中文</button>
-            <button type="button" data-lang-switch="en">English</button>
+          <div class="topbar-right">
+            <nav class="nav" aria-label="主要導覽">
+              <a href="../" data-lang-block="zh">首頁</a>
+              <a href="../privacy/" data-lang-block="zh">隱私權政策</a>
+              <a href="../privacy-choices/" data-lang-block="zh">資料選擇權</a>
+              <a href="../delete-account/" data-lang-block="zh">刪除帳號</a>
+              <a href="../support/" data-lang-block="zh" aria-current="page">支援</a>
+              <a href="../" data-lang-block="en">Home</a>
+              <a href="../privacy/" data-lang-block="en">Privacy Policy</a>
+              <a href="../privacy-choices/" data-lang-block="en">Privacy Choices</a>
+              <a href="../delete-account/" data-lang-block="en">Delete Account</a>
+              <a href="../support/" data-lang-block="en" aria-current="page">Support</a>
+            </nav>
+            <div class="lang-toggle" role="group" aria-label="Language switch">
+              <button type="button" data-lang-switch="zh">中文</button>
+              <button type="button" data-lang-switch="en">English</button>
+            </div>
           </div>
         </header>
 
         <main>
-          <section class="hero">
-            <div class="hero-copy">
-              <div class="eyebrow" data-lang-block="zh">Support</div>
+          <section class="page-hero">
+            <div>
+              <div class="eyebrow" data-lang-block="zh">支援中心</div>
               <div class="eyebrow" data-lang-block="en">Support</div>
-              <h1 data-lang-block="zh">支援與聯絡方式</h1>
-              <h1 data-lang-block="en">Support and contact details</h1>
-              <p data-lang-block="zh">這裡放使用者問題與帳號管理相關的聯絡資訊，方便公開存取。</p>
-              <p data-lang-block="en">This page provides contact details for user questions and account management.</p>
+              <h1 data-lang-block="zh">使用說明與客服聯絡</h1>
+              <h1 data-lang-block="en">Help, FAQs, and contact details</h1>
+              <p data-lang-block="zh">
+                包含 1.6 螢幕時間兌換設定、家庭代碼綁定、Widget／iMessage 快速入口、iPhone Duo 版面與帳號問題排解。
+              </p>
+              <p data-lang-block="en">
+                Find answers on 1.6 Screen Time setup, family code binding, Widgets and iMessage quick entry, iPhone Duo layouts, and account support.
+              </p>
               <p class="language-note" data-lang-block="en">English view. Traditional Chinese is the primary language of this site.</p>
               <div class="hero-actions" data-lang-block="zh">
-                <a class="button primary" href="https://apps.apple.com/app/id6783416910">安裝 App</a>
-                <a class="button secondary" href="../">回首頁</a>
+                <a class="button primary" href="mailto:willsbormac@gmail.com">寄信聯絡支援</a>
+                <a class="button secondary" href="https://apps.apple.com/app/id6783416910">前往 App Store</a>
               </div>
               <div class="hero-actions" data-lang-block="en">
-                <a class="button primary" href="https://apps.apple.com/app/id6783416910">Install app</a>
-                <a class="button secondary" href="../">Back to home</a>
+                <a class="button primary" href="mailto:willsbormac@gmail.com">Email support</a>
+                <a class="button secondary" href="https://apps.apple.com/app/id6783416910">Open App Store</a>
               </div>
             </div>
             <div class="hero-panel">
               <div class="stat" data-lang-block="zh">
-                <strong>Email</strong>
+                <strong>聯絡信箱</strong>
                 <span><a href="mailto:willsbormac@gmail.com">willsbormac@gmail.com</a></span>
               </div>
               <div class="stat" data-lang-block="en">
-                <strong>Email</strong>
+                <strong>Support email</strong>
                 <span><a href="mailto:willsbormac@gmail.com">willsbormac@gmail.com</a></span>
               </div>
               <div class="stat" data-lang-block="zh">
-                <strong>服務範圍</strong>
-                <span>App 使用說明、帳號問題、資料刪除。</span>
+                <strong>協助項目</strong>
+                <span>家長／小孩綁定、螢幕時間授權、同步排錯與帳號刪除協助。</span>
               </div>
               <div class="stat" data-lang-block="en">
-                <strong>Service area</strong>
-                <span>App usage help, account issues, and data deletion.</span>
+                <strong>What we help with</strong>
+                <span>Parent-child binding, Screen Time authorization, sync troubleshooting, and account deletion.</span>
               </div>
               <div class="stat" data-lang-block="zh">
-                <strong>安裝 App</strong>
-                <span><a href="https://apps.apple.com/app/id6783416910">App Store 下載連結</a></span>
+                <strong>內建互動教學</strong>
+                <span>在 App 內點選「使用教學」，可隨時以純模擬資料演練零用錢與螢幕時間流程。</span>
               </div>
               <div class="stat" data-lang-block="en">
-                <strong>Install app</strong>
-                <span><a href="https://apps.apple.com/app/id6783416910">App Store download link</a></span>
+                <strong>Built-in tutorials</strong>
+                <span>Open Tutorials inside the app anytime to practice allowance and Screen Time flows with demo data.</span>
               </div>
             </div>
           </section>
 
           <section class="section">
-            <div class="grid two">
-              <article class="card">
-                <h3 data-lang-block="zh">常見問題</h3>
-                <h3 data-lang-block="en">Common questions</h3>
-                <ul data-lang-block="zh">
-                  <li>如何重新登入家長帳號。</li>
-                  <li>如何綁定小孩帳號與家庭代碼。</li>
-                  <li>如何刪除帳號與資料。</li>
-                  <li>如果看不到資料，先確認登入的是哪個角色。</li>
-                </ul>
-                <ul data-lang-block="en">
-                  <li>How to sign in again as a parent.</li>
-                  <li>How to bind a child account with a family code.</li>
-                  <li>How to delete an account and related data.</li>
-                  <li>If data is missing, check which role is signed in.</li>
-                </ul>
-              </article>
-              <article class="card">
-                <h3 data-lang-block="zh">聯絡方式</h3>
-                <h3 data-lang-block="en">Contact</h3>
+            <div class="section-header" data-lang-block="zh">
+              <h2>常見問題（FAQ）</h2>
+            </div>
+            <div class="section-header" data-lang-block="en">
+              <h2>Frequently asked questions</h2>
+            </div>
+            <div class="faq-list">
+              <article class="faq-item">
+                <h3 data-lang-block="zh">1. 如何開啟 1.6 的「螢幕時間兌換」功能？</h3>
+                <h3 data-lang-block="en">1. How do I set up 1.6 Screen Time redemption?</h3>
                 <p data-lang-block="zh">
-                  如果你遇到登入、資料同步或帳號刪除問題，請直接來信，我們會協助確認。
+                  請確認家長與孩子的 Apple 帳號已加入同一個「Apple 家人共享」群組。先在家長端「螢幕時間管理」選擇共用扣款規則（或設為免扣款）並開啟管理；接著在孩子裝置點選「設定這台裝置」由家長授權 Family Controls 並選擇受限 App，同步完成後孩子即可依分鐘申請使用時間。
                 </p>
                 <p data-lang-block="en">
-                  If you run into sign-in, sync, or account deletion issues, send us an email and we will help investigate.
+                  Make sure the parent and child Apple Accounts belong to the same Apple Family Sharing group. In Parent Mode → Screen Time Management, choose a shared per-minute rule (or free mode) and enable management. Then authorize Family Controls on the child's device, pick the restricted apps, and sync so the child can request earned minutes.
+                </p>
+              </article>
+              <article class="faq-item">
+                <h3 data-lang-block="zh">2. 「每週免確認」與「臨時免確認」有什麼差別？</h3>
+                <h3 data-lang-block="en">2. What is the difference between weekly and temporary auto-approval?</h3>
+                <p data-lang-block="zh">
+                  「每週免確認」可設定固定時段（例如週末下午），孩子在時段內申請螢幕時間會依規則自動核准；「臨時免確認」則適合單次彈性放行（例如今晚 22:00 前）。兩者核准後都仍需由孩子按下「開始」才會起算倒數。
+                </p>
+                <p data-lang-block="en">
+                  Weekly auto-approval lets you define recurring windows (such as weekend afternoons) where requests approve automatically under your rule. Temporary auto-approval sets a one-off deadline (such as tonight at 10:00 PM). In both cases, the timer only starts once the child taps Start.
+                </p>
+              </article>
+              <article class="faq-item">
+                <h3 data-lang-block="zh">3. 如何綁定小孩裝置？如果看不到家庭資料怎麼辦？</h3>
+                <h3 data-lang-block="en">3. How do I bind a child device or fix missing family data?</h3>
+                <p data-lang-block="zh">
+                  家長可在控制台點選分享或檢視家庭代碼與 4 位數 PIN 碼，在小孩裝置選擇「我是小孩」輸入即可完成綁定。若登入後看不到原有資料，請先確認是否使用同一組 Apple／Google／Email 家長帳號，或是否誤選為另一角色。
+                </p>
+                <p data-lang-block="en">
+                  Share the family invite code and 4-digit child PIN from the Parent Dashboard, then choose Child Mode on the child's device to link. If expected records are missing, confirm you signed in with the same parent account (Apple, Google, or Email) and selected the right role.
+                </p>
+              </article>
+              <article class="faq-item">
+                <h3 data-lang-block="zh">4. 為什麼小孩裝置暫時無法登出？</h3>
+                <h3 data-lang-block="en">4. Why is child device sign-out temporarily blocked?</h3>
+                <p data-lang-block="zh">
+                  當家長已開啟該孩子的螢幕時間管理，或裝置上仍有進行中的螢幕時間限制與未完成申請時，系統會防止孩子自行登出繞過限制。請先由家長端關閉該孩子的螢幕時間管理，待孩子裝置同步解除限制後即可正常登出。
+                </p>
+                <p data-lang-block="en">
+                  While parental Screen Time management is active—or a restriction/open request is still syncing—child sign-out is locked so restrictions cannot be bypassed. Turn off Screen Time management from the parent device first, sync the child device, and then sign out.
+                </p>
+              </article>
+              <article class="faq-item">
+                <h3 data-lang-block="zh">5. 如何透過 Widget 或 iMessage 快速使用？</h3>
+                <h3 data-lang-block="en">5. How do Widgets and iMessage quick entry work?</h3>
+                <p data-lang-block="zh">
+                  先在主 App 完成家長或小孩登入後，即可於主畫面長按加入「家庭零用錢管家」Widget 查看餘額與待審核；也可在 Apple Messages 對話欄開啟擴充功能快速記帳或回報任務（支援日期與時間選擇）。
+                </p>
+                <p data-lang-block="en">
+                  After signing in through the main app, add the Allowance Family Home Screen Widget to check balances and pending counts, or open the extension inside Apple Messages to log entries and submit tasks with custom dates and times.
                 </p>
               </article>
             </div>
           </section>
+
+          <section class="section">
+            <div class="note">
+              <h3 data-lang-block="zh">需要進一步協助？</h3>
+              <h3 data-lang-block="en">Need more help?</h3>
+              <p data-lang-block="zh">
+                來信 <a href="mailto:willsbormac@gmail.com">willsbormac@gmail.com</a> 時，歡迎附上你的裝置型號、iOS 版本與問題簡述，我們會盡快回覆協助確認。
+              </p>
+              <p data-lang-block="en">
+                Email <a href="mailto:willsbormac@gmail.com">willsbormac@gmail.com</a> with your device model, iOS version, and a short description of the issue and we will follow up.
+              </p>
+            </div>
+          </section>
         </main>
+
         <footer class="footer">
-          <p data-lang-block="zh">版本：1.0.0 · 最後更新：2026-06-22。</p>
-          <p data-lang-block="en">Version 1.0.0 · Last updated: 2026-06-22.</p>
-          <p data-lang-block="zh">本頁內容可能會不定期更新，恕不另行通知；請以網站最新版本為準。</p>
-          <p data-lang-block="en">This page may be updated from time to time without prior notice; please refer to the latest version on this site.</p>
+          <p data-lang-block="zh">© 2026 Allowance Family（家庭零用錢管家） · 版本：1.6 · 最後更新：2026-12-25。</p>
+          <p data-lang-block="en">© 2026 Allowance Family · Version 1.6 · Last updated: 2026-12-25.</p>
+          <p data-lang-block="zh">本頁內容可能會隨版本不定期更新，請以網站最新版本為準。</p>
+          <p data-lang-block="en">This page may be updated from time to time; please refer to the latest published version.</p>
         </footer>
       </div>
     </div>

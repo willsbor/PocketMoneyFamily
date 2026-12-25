@@ -21,11 +21,25 @@
     });
   }
 
+  function syncCrossLinks(lang) {
+    document.querySelectorAll("[data-cross-link]").forEach((link) => {
+      const base = link.getAttribute("data-cross-link");
+      if (base) {
+        link.setAttribute("href", base + "?lang=" + lang);
+      }
+    });
+  }
+
   function applyLanguage(lang) {
     const nextLang = supported.has(lang) ? lang : "zh";
     document.documentElement.dataset.lang = nextLang;
     document.documentElement.lang = nextLang === "en" ? "en" : "zh-Hant";
+    const titleAttr = nextLang === "en" ? "titleEn" : "titleZh";
+    if (document.documentElement.dataset[titleAttr]) {
+      document.title = document.documentElement.dataset[titleAttr];
+    }
     updateButtons(nextLang);
+    syncCrossLinks(nextLang);
     try {
       window.localStorage.setItem(storageKey, nextLang);
     } catch (_) {

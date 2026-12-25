@@ -1,0 +1,34 @@
+# Allowance Family (家庭零用錢管家)
+
+> Parent-child allowance, chore rewards, and Apple Family Controls Screen Time redemption app for iPhone, iPad, and iPhone Duo, with Home Screen Widgets and iMessage quick entry.
+> 家庭零用錢管家（Allowance Family）協助家長與孩子建立清楚的親子約定：管理家務獎勵、零用錢帳本與 Apple 螢幕時間兌換，支援 iPhone、iPad、iPhone Duo、主畫面 Widget 與 iMessage 快速記帳。
+
+## Canonical Links
+- Official Website: https://willsbor.github.io/PocketMoneyFamily/
+- Support & FAQ: https://willsbor.github.io/PocketMoneyFamily/support/
+- Privacy Policy: https://willsbor.github.io/PocketMoneyFamily/privacy/
+- Privacy Choices: https://willsbor.github.io/PocketMoneyFamily/privacy-choices/
+- Delete Account Guide: https://willsbor.github.io/PocketMoneyFamily/delete-account/
+- App Store: https://apps.apple.com/app/id6783416910
+- Contact: willsbormac@gmail.com
+
+## Core Facts
+- Developer: Willsbor
+- Current Version: 1.6
+- Platform: iOS, iPadOS (iPhone, iPad, iPhone Duo dual-pane layout, Home Screen Widgets, iMessage extension)
+- Category: Lifestyle / Parenting & Family Chore Allowance Tracker (non-financial routine ledger; not a bank or payment processor)
+- Privacy Model: Sign in with Apple, Google, or Email. No cross-app ad tracking, no data selling, and full in-app deletion of individual child profiles or entire parent accounts.
+
+## Key Capabilities
+1. **Shared Parent-Child Ledger (親子雙端透明帳本)**: Bind child devices via family invite code and 4-digit PIN. Supports fixed chore rewards, score ranges, per-unit rates, manual adjustments, and batch settlements.
+2. **Screen Time Redemption (1.6 螢幕時間兌換)**: Powered by Apple Family Controls. Parents select restricted apps on the child's device, link a per-minute allowance deduction rule or free mode, and configure weekly or temporary auto-approval windows. Children preview estimated deductions before requesting and tap Start when ready; shields restore automatically when the countdown ends.
+3. **Quick Daily Entry & Adaptive Layout**: Check balances and pending approvals from Home Screen Widgets, log entries or submit completed tasks with dates inside Apple Messages, and use adaptive split-view on unfolded iPhone Duo and iPad.
+
+## Frequently Asked Questions (AEO Summary)
+- **Is Allowance Family a banking or real-money payment app?** No. It is a family routine and allowance ledger for tracking chores, rewards, and Screen Time agreements without handling real bank accounts or financial transfers.
+- **How does 1.6 Screen Time redemption work?** Parent and child Apple Accounts must be in the same Apple Family Sharing group. The parent enables Screen Time Management and authorizes Family Controls on the child's device; the child then requests minutes, previews any allowance deduction, and starts the timer.
+- **Can I delete a child profile or my parent account?** Yes. Parents can delete an individual child profile or their entire parent account directly inside the app (turn off active Screen Time management first so app shields are cleanly removed).
+
+## More Apps by Willsbor
+- **StashBox** (iPhone / iPad / iPhone Duo): 100% on-device offline visual inspiration library separate from Apple Photos, with AND/OR multi-tag search and optional personal iCloud sync — https://willsbor.github.io/StashBoxSite/
+- **PhotoOffload** (macOS): Safely offload large 4K videos and multi-day events from Mac Apple Photos to an external SSD or NAS with SHA-256 verification — https://photooffload-mac.web.app/

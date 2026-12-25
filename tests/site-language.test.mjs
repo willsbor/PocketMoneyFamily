@@ -31,7 +31,7 @@ function runSiteScript({ search = "", storedLanguage = null } = {}) {
   ];
   const crossLinks = [
     {
-      attributes: { "data-cross-link": "https://willsbor.github.io/StashBoxSite/", href: "https://willsbor.github.io/StashBoxSite/" },
+      attributes: { "data-cross-link": "https://stashbox.siangchi.com/", href: "https://stashbox.siangchi.com/" },
       getAttribute(name) {
         return this.attributes[name] ?? null;
       },
@@ -40,7 +40,7 @@ function runSiteScript({ search = "", storedLanguage = null } = {}) {
       },
     },
     {
-      attributes: { "data-cross-link": "https://photooffload-mac.web.app/", href: "https://photooffload-mac.web.app/" },
+      attributes: { "data-cross-link": "https://photooffload.siangchi.com/", href: "https://photooffload.siangchi.com/" },
       getAttribute(name) {
         return this.attributes[name] ?? null;
       },
@@ -110,8 +110,8 @@ test("query string language takes priority over stored language", () => {
   assert.equal(result.document.title, "Allowance Family — Chores, Allowance & Screen Time");
   assert.equal(result.storedLanguage, "en");
   assert.equal(result.switchButtons[1].attributes["aria-pressed"], "true");
-  assert.equal(result.crossLinks[0].attributes.href, "https://willsbor.github.io/StashBoxSite/?lang=en");
-  assert.equal(result.crossLinks[1].attributes.href, "https://photooffload-mac.web.app/?lang=en");
+  assert.equal(result.crossLinks[0].attributes.href, "https://stashbox.siangchi.com/?lang=en");
+  assert.equal(result.crossLinks[1].attributes.href, "https://photooffload.siangchi.com/?lang=en");
 });
 
 test("stored language is used when query string is absent", () => {

@@ -4,11 +4,11 @@
 > 家庭零用錢管家（Allowance Family）協助家長與孩子建立清楚的親子約定：管理家務獎勵、零用錢帳本與 Apple 螢幕時間兌換，支援 iPhone、iPad、iPhone Duo、主畫面 Widget 與 iMessage 快速記帳。
 
 ## Canonical Links
-- Official Website: https://willsbor.github.io/PocketMoneyFamily/
-- Support & FAQ: https://willsbor.github.io/PocketMoneyFamily/support/
-- Privacy Policy: https://willsbor.github.io/PocketMoneyFamily/privacy/
-- Privacy Choices: https://willsbor.github.io/PocketMoneyFamily/privacy-choices/
-- Delete Account Guide: https://willsbor.github.io/PocketMoneyFamily/delete-account/
+- Official Website: https://pocketmoney.siangchi.com/
+- Support & FAQ: https://pocketmoney.siangchi.com/support/
+- Privacy Policy: https://pocketmoney.siangchi.com/privacy/
+- Privacy Choices: https://pocketmoney.siangchi.com/privacy-choices/
+- Delete Account Guide: https://pocketmoney.siangchi.com/delete-account/
 - App Store: https://apps.apple.com/app/id6783416910
 - Contact: willsbormac@gmail.com
 
@@ -30,5 +30,5 @@
 - **Can I delete a child profile or my parent account?** Yes. Parents can delete an individual child profile or their entire parent account directly inside the app (turn off active Screen Time management first so app shields are cleanly removed).
 
 ## More Apps by Willsbor
-- **StashBox** (iPhone / iPad / iPhone Duo): 100% on-device offline visual inspiration library separate from Apple Photos, with AND/OR multi-tag search and optional personal iCloud sync — https://willsbor.github.io/StashBoxSite/
-- **PhotoOffload** (macOS): Safely offload large 4K videos and multi-day events from Mac Apple Photos to an external SSD or NAS with SHA-256 verification — https://photooffload-mac.web.app/
+- **StashBox** (iPhone / iPad / iPhone Duo): 100% on-device offline visual inspiration library separate from Apple Photos, with AND/OR multi-tag search and optional personal iCloud sync — https://stashbox.siangchi.com/
+- **PhotoOffload** (macOS): Safely offload large 4K videos and multi-day events from Mac Apple Photos to an external SSD or NAS with SHA-256 verification — https://photooffload.siangchi.com/

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>親子零用錢帳本與 Apple 螢幕時間兌換設定指南 — 家庭零用錢管家</title>
+  <meta name="description" content="完整步驟說明如何使用家庭零用錢管家（Allowance Family）建立親子家務獎勵規則、透明零用錢帳本，並搭配 Apple 家人共享與 Family Controls 設定 1.6 螢幕時間兌換。">
+  <link rel="canonical" href="https://pocketmoney.siangchi.com/guide/family-allowance-screen-time-setup/">
+  <link rel="icon" href="../../assets/images/favicon.png" type="image/png">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="親子零用錢帳本與 Apple 螢幕時間兌換設定指南 — 家庭零用錢管家">
+  <meta property="og:description" content="從 Apple 家人共享前置設定、家庭邀請碼綁定，到家務獎勵與 1.6 螢幕時間兌換的完整親子設定流程。">
+  <meta property="og:url" content="https://pocketmoney.siangchi.com/guide/family-allowance-screen-time-setup/">
+  <meta property="og:image" content="https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Willsbor", "item": "https://siangchi.com/" },
+          { "@type": "ListItem", "position": 2, "name": "家庭零用錢管家", "item": "https://pocketmoney.siangchi.com/" },
+          { "@type": "ListItem", "position": 3, "name": "零用錢與螢幕時間設定指南", "item": "https://pocketmoney.siangchi.com/guide/family-allowance-screen-time-setup/" }
+        ]
+      },
+      {
+        "@type": "HowTo",
+        "name": "How to Set Up Family Allowance & Apple Screen Time Redemption",
+        "description": "Configure parent-child allowance rules, chores, and Apple Family Controls Screen Time redemption in Allowance Family.",
+        "tool": [{ "@type": "HowToTool", "name": "Allowance Family (家庭零用錢管家)" }],
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Confirm Apple Family Sharing prerequisites",
+            "text": "Ensure both parent and child Apple Accounts belong to the same Apple Family Sharing group before enabling Screen Time management."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Create family rules and bind the child device",
+            "text": "Sign in as a parent, add chore reward rules and child profiles, then bind the child's device using the family invite code and 4-digit PIN."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Authorize Family Controls and choose restricted apps",
+            "text": "Enable Screen Time management in Parent Mode, authorize Apple Family Controls on the child's device, select restricted apps, and set per-minute deduction or free redemption rules."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 4,
+            "name": "Request minutes and let shields restore automatically",
+            "text": "Children preview estimated allowance deductions before requesting minutes, tap Start when ready, and app shields automatically re-apply when the timer ends."
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script>
+    (function () {
+      var q = new URLSearchParams(window.location.search).get("lang");
+      var saved = null;
+      try { saved = localStorage.getItem("pocketmoneyfamily-language"); } catch (_) {}
+      var lang = (q === "en" || q === "zh") ? q : (saved === "en" || saved === "zh") ? saved : "zh";
+      document.documentElement.dataset.lang = lang;
+      document.documentElement.lang = lang === "en" ? "en" : "zh-Hant";
+    })();
+  </script>
+  <style>
+    :root { --bg:#f8f7f4; --surface:#fff; --ink:#171717; --muted:#5c5b57; --line:rgba(23,23,23,.12); --accent:#1d4ed8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang TC","Noto Sans TC",sans-serif; background:var(--bg); color:var(--ink); line-height:1.75; }
+    html[data-lang="zh"] .lang-en { display:none !important; }
+    html[data-lang="en"] .lang-zh { display:none !important; }
+    .wrap { max-width:780px; margin:0 auto; padding:28px 20px 64px; }
+    .topbar { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:28px; font-size:.9rem; color:var(--muted); }
+    .topbar a { color:var(--accent); text-decoration:none; font-weight:600; }
+    .lang-btn { border:1px solid var(--line); background:var(--surface); color:var(--ink); border-radius:999px; padding:5px 12px; cursor:pointer; font-size:.84rem; }
+    article { background:var(--surface); border:1px solid var(--line); border-radius:20px; padding:34px 28px; }
+    h1 { margin:0 0 12px; font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.25; letter-spacing:-.02em; }
+    .lead { color:var(--muted); margin:0 0 26px; font-size:1.02rem; }
+    h2 { margin:28px 0 10px; font-size:1.22rem; }
+    ol, ul { padding-left:20px; margin:0 0 16px; }
+    li { margin-bottom:8px; }
+    .callout { background:#f1efe9; border-left:4px solid var(--accent); padding:14px 16px; border-radius:10px; margin:20px 0; font-size:.94rem; }
+    .cta-box { margin-top:32px; padding-top:22px; border-top:1px solid var(--line); display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+    .btn { display:inline-block; padding:10px 18px; border-radius:999px; text-decoration:none; font-weight:600; font-size:.92rem; }
+    .btn-primary { background:#171717; color:#fff; }
+    .btn-secondary { border:1px solid var(--line); color:var(--ink); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div><a href="https://pocketmoney.siangchi.com/">← 家庭零用錢管家</a> · <a href="https://siangchi.com/">Willsbor</a></div>
+      <button id="langToggle" class="lang-btn" type="button">English</button>
+    </div>
+    <article>
+      <h1 class="lang-zh">親子零用錢帳本與 Apple 螢幕時間兌換設定指南</h1>
+      <h1 class="lang-en">Guide to Family Allowance Tracking & Apple Screen Time Redemption</h1>
+
+      <p class="lead lang-zh">透過清楚的家務獎勵規則、透明的零用錢帳本與 Apple Family Controls 螢幕時間兌換，減少日常催促與討價還價。本文整理完整四步驟設定流程。</p>
+      <p class="lead lang-en">Turn daily chores, allowance tracking, and screen time into clear family agreements powered by Apple Family Controls. Follow these four steps to get started.</p>
+
+      <h2 class="lang-zh">四步驟完成家庭設定（家庭零用錢管家）</h2>
+      <h2 class="lang-en">4-Step Family Setup</h2>
+      <ol class="lang-zh">
+        <li><strong>確認 Apple 家人共享群組</strong>：若要使用 1.6 螢幕時間兌換功能，家長與孩子的 Apple 帳號需先加入同一個 Apple 家人共享群組。</li>
+        <li><strong>建立規則並綁定孩子裝置</strong>：家長登入後設定家務獎勵規則（固定金額、分數區間或計次單價）與孩子檔案，再以家庭邀請碼與 4 碼 PIN 綁定孩子裝置。</li>
+        <li><strong>開啟螢幕時間管理並選擇受限 App</strong>：在家長端開啟螢幕時間管理後，於孩子裝置授權 Apple Family Controls，挑選受限 App，並設定每分鐘扣款規則或免費兌換模式與自動核准時段。</li>
+        <li><strong>透明申請、時間到自動恢復鎖定</strong>：孩子送出分鐘數申請前可即時預覽預計扣除零用錢，核准後按下開始計時；倒數結束時受限 App 會自動恢復鎖定。</li>
+      </ol>
+      <ol class="lang-en">
+        <li><strong>Confirm Apple Family Sharing</strong>: For 1.6 Screen Time redemption, parent and child Apple Accounts must be in the same Apple Family Sharing group.</li>
+        <li><strong>Set chore rules and bind the child device</strong>: Sign in as a parent, configure chore rewards (fixed, score range, or per-unit), and bind the child device via family invite code and 4-digit PIN.</li>
+        <li><strong>Enable Screen Time management</strong>: Turn on Screen Time management in Parent Mode, authorize Apple Family Controls on the child device, pick restricted apps, and link per-minute allowance rules or auto-approval windows.</li>
+        <li><strong>Preview deductions and auto-restore shields</strong>: Kids preview estimated allowance deductions before requesting time and tap Start when ready; app shields automatically return when time runs out.</li>
+      </ol>
+
+      <div class="callout lang-zh">
+        <strong>說明：</strong>家庭零用錢管家為親子生活約定與帳本工具，不涉及真實銀行帳戶或金流轉帳；目前 1.6 新版本正於 App Store 審核中。
+      </div>
+      <div class="callout lang-en">
+        <strong>Note:</strong> Allowance Family is a household routine ledger (not a bank or payment service). Version 1.6 is currently in App Store review.
+      </div>
+
+      <div class="cta-box">
+        <a class="btn btn-primary" href="https://pocketmoney.siangchi.com/">
+          <span class="lang-zh">返回家庭零用錢管家官網</span>
+          <span class="lang-en">Back to Allowance Family</span>
+        </a>
+        <a class="btn btn-secondary" href="https://pocketmoney.siangchi.com/support/">
+          <span class="lang-zh">支援與常見問題</span>
+          <span class="lang-en">Support & FAQ</span>
+        </a>
+      </div>
+    </article>
+  </div>
+  <script>
+    (function () {
+      var btn = document.getElementById("langToggle");
+      function apply(l) {
+        var next = l === "en" ? "en" : "zh";
+        document.documentElement.dataset.lang = next;
+        document.documentElement.lang = next === "en" ? "en" : "zh-Hant";
+        if (btn) btn.textContent = next === "en" ? "繁體中文" : "English";
+        try { localStorage.setItem("pocketmoneyfamily-language", next); } catch (_) {}
+      }
+      apply(document.documentElement.dataset.lang || "zh");
+      if (btn) btn.addEventListener("click", function () { apply(document.documentElement.dataset.lang === "en" ? "zh" : "en"); });
+    })();
+  </script>
+</body>
+</html>

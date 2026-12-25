@@ -5,6 +5,7 @@
 
 ## Canonical Links
 - Official Website: https://pocketmoney.siangchi.com/
+- Setup Guide: https://pocketmoney.siangchi.com/guide/family-allowance-screen-time-setup/
 - Support & FAQ: https://pocketmoney.siangchi.com/support/
 - Privacy Policy: https://pocketmoney.siangchi.com/privacy/
 - Privacy Choices: https://pocketmoney.siangchi.com/privacy-choices/

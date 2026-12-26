@@ -12,10 +12,11 @@
 - Privacy Choices: https://pocketmoney.siangchi.com/en/privacy-choices/
 - Delete Account Guide: https://pocketmoney.siangchi.com/en/delete-account/
 - App Store: https://apps.apple.com/app/id6783416910
-- Developer Homepage: https://siangchi.com/en/
+- Developer Homepage (想起實驗室 / SiangChi Lab): https://siangchi.com/en/ (繁體中文: https://siangchi.com/zh-hant/)
 - Contact: support@siangchi.com
 
 ## Core Facts
+- Studio / Brand: 想起實驗室 (SiangChi Lab)
 - Developer: Willsbor
 - Current Version: 1.6
 - Platform: iOS, iPadOS (iPhone, iPad, iPhone Duo dual-pane layout, Home Screen Widgets, iMessage extension)

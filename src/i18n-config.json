@@ -1,0 +1,205 @@
+{
+  "siteOrigin": "https://pocketmoney.siangchi.com",
+  "defaultLocale": "en",
+  "lastmod": "2026-12-26",
+  "storageKey": "pocketmoneyfamily_locale",
+  "legacyStorageKey": "pocketmoneyfamily-language",
+  "locales": [
+    {
+      "code": "zh-hant",
+      "short": "zh",
+      "htmlLang": "zh-Hant",
+      "hreflang": "zh-Hant",
+      "ogLocale": "zh_TW",
+      "ogLocaleAlternate": "en_US",
+      "switchTarget": "en",
+      "switchLabel": "English"
+    },
+    {
+      "code": "en",
+      "short": "en",
+      "htmlLang": "en",
+      "hreflang": "en",
+      "ogLocale": "en_US",
+      "ogLocaleAlternate": "zh_TW",
+      "switchTarget": "zh-hant",
+      "switchLabel": "繁體中文"
+    }
+  ],
+  "pages": [
+    {
+      "file": "index.html",
+      "route": "/",
+      "priority": "1.0",
+      "meta": {
+        "zh-hant": {
+          "title": "家庭零用錢管家 · Allowance Family",
+          "description": "家庭零用錢管家（Allowance Family）協助家長與孩子管理零用錢、任務獎勵與螢幕時間兌換，支援 iPhone、iPhone Duo、iPad、Widget 與 iMessage。",
+          "ogTitle": "家庭零用錢管家 · Allowance Family",
+          "ogDescription": "把家務獎勵、零用錢帳本與 Apple 螢幕時間兌換變成清楚的親子約定，支援 iPhone、iPhone Duo、iPad、Widget 與 iMessage。",
+          "ogImage": "https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg",
+          "ogImageAlt": "家庭零用錢管家主題橫幅",
+          "twitterTitle": "家庭零用錢管家 · Allowance Family",
+          "twitterDescription": "把家務獎勵、零用錢帳本與 Apple 螢幕時間兌換變成清楚的親子約定。",
+          "twitterImage": "https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg"
+        },
+        "en": {
+          "title": "Allowance Family — Chores, Allowance & Screen Time",
+          "description": "Turn chores, allowance tracking, and Apple Family Controls Screen Time redemption into clear family agreements on iPhone, iPad, and iPhone Duo.",
+          "ogTitle": "Allowance Family — Chores, Allowance & Screen Time",
+          "ogDescription": "Turn chores, allowance tracking, and Apple Family Controls Screen Time redemption into clear family agreements on iPhone, iPad, and iPhone Duo.",
+          "ogImage": "https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg",
+          "ogImageAlt": "Allowance Family chores, allowance and screen time hero banner",
+          "twitterTitle": "Allowance Family — Chores, Allowance & Screen Time",
+          "twitterDescription": "Turn chores, allowance tracking, and Apple Family Controls Screen Time redemption into clear family agreements on iPhone, iPad, and iPhone Duo.",
+          "twitterImage": "https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg"
+        }
+      }
+    },
+    {
+      "file": "support/index.html",
+      "route": "/support/",
+      "priority": "0.8",
+      "meta": {
+        "zh-hant": {
+          "title": "支援中心 — 家庭零用錢管家",
+          "description": "家庭零用錢管家常見問題、親子綁定方式、螢幕時間兌換設定與客服聯絡管道。",
+          "ogTitle": "支援中心 — 家庭零用錢管家",
+          "ogDescription": "家庭零用錢管家常見問題、親子綁定方式、螢幕時間兌換設定與客服聯絡管道。",
+          "ogImage": "https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg",
+          "ogImageAlt": "家庭零用錢管家支援中心",
+          "twitterTitle": "支援中心 — 家庭零用錢管家",
+          "twitterDescription": "家庭零用錢管家常見問題、親子綁定與螢幕時間兌換說明。",
+          "twitterImage": "https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg"
+        },
+        "en": {
+          "title": "Support & FAQ — Allowance Family",
+          "description": "Allowance Family support, FAQ, family invite code pairing, Apple Family Controls Screen Time redemption, and contact details.",
+          "ogTitle": "Support & FAQ — Allowance Family",
+          "ogDescription": "Allowance Family support, FAQ, family invite code pairing, Screen Time redemption, and contact details.",
+          "ogImage": "https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg",
+          "ogImageAlt": "Allowance Family Support and FAQ",
+          "twitterTitle": "Support & FAQ — Allowance Family",
+          "twitterDescription": "Allowance Family support, FAQ, family pairing, and Screen Time redemption.",
+          "twitterImage": "https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg"
+        }
+      }
+    },
+    {
+      "file": "privacy/index.html",
+      "route": "/privacy/",
+      "priority": "0.6",
+      "meta": {
+        "zh-hant": {
+          "title": "隱私權政策 — 家庭零用錢管家",
+          "description": "家庭零用錢管家隱私權政策：說明帳號資料、孩子檔案、無跨 App 廣告追蹤與帳號刪除權限。",
+          "ogTitle": "隱私權政策 — 家庭零用錢管家",
+          "ogDescription": "家庭零用錢管家隱私權政策：無跨 App 廣告追蹤、不販售資料，並支援在 App 內完整刪除資料。",
+          "ogImage": "https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg",
+          "ogImageAlt": "家庭零用錢管家隱私權政策",
+          "twitterTitle": "隱私權政策 — 家庭零用錢管家",
+          "twitterDescription": "無跨 App 廣告追蹤、不販售資料，支援 App 內完整刪除資料。",
+          "twitterImage": "https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg"
+        },
+        "en": {
+          "title": "Privacy Policy — Allowance Family",
+          "description": "Allowance Family Privacy Policy covering parent and child profile data, zero cross-app ad tracking, and full in-app data deletion.",
+          "ogTitle": "Privacy Policy — Allowance Family",
+          "ogDescription": "Allowance Family Privacy Policy covering parent and child profile data, zero cross-app ad tracking, and full in-app data deletion.",
+          "ogImage": "https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg",
+          "ogImageAlt": "Allowance Family Privacy Policy",
+          "twitterTitle": "Privacy Policy — Allowance Family",
+          "twitterDescription": "Zero cross-app ad tracking, no data selling, and full in-app data deletion.",
+          "twitterImage": "https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg"
+        }
+      }
+    },
+    {
+      "file": "privacy-choices/index.html",
+      "route": "/privacy-choices/",
+      "priority": "0.5",
+      "meta": {
+        "zh-hant": {
+          "title": "資料選擇權 — 家庭零用錢管家",
+          "description": "管理家庭零用錢管家的資料與隱私選擇，包括帳號存取、更正與刪除方式。",
+          "ogTitle": "資料選擇權 — 家庭零用錢管家",
+          "ogDescription": "管理家庭零用錢管家的資料與隱私選擇。",
+          "ogImage": "https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg",
+          "ogImageAlt": "家庭零用錢管家資料選擇權",
+          "twitterTitle": "資料選擇權 — 家庭零用錢管家",
+          "twitterDescription": "管理家庭零用錢管家的資料與隱私選擇。",
+          "twitterImage": "https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg"
+        },
+        "en": {
+          "title": "Your Privacy Choices — Allowance Family",
+          "description": "Manage your data and privacy choices in Allowance Family, including data access, correction, and deletion options.",
+          "ogTitle": "Your Privacy Choices — Allowance Family",
+          "ogDescription": "Manage your data and privacy choices in Allowance Family.",
+          "ogImage": "https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg",
+          "ogImageAlt": "Allowance Family Privacy Choices",
+          "twitterTitle": "Your Privacy Choices — Allowance Family",
+          "twitterDescription": "Manage your data and privacy choices in Allowance Family.",
+          "twitterImage": "https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg"
+        }
+      }
+    },
+    {
+      "file": "delete-account/index.html",
+      "route": "/delete-account/",
+      "priority": "0.5",
+      "meta": {
+        "zh-hant": {
+          "title": "刪除帳號 — 家庭零用錢管家",
+          "description": "如何在家庭零用錢管家 App 內刪除單一孩子檔案或完整家長帳號的步驟說明。",
+          "ogTitle": "刪除帳號 — 家庭零用錢管家",
+          "ogDescription": "如何在家庭零用錢管家 App 內刪除單一孩子檔案或完整家長帳號。",
+          "ogImage": "https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg",
+          "ogImageAlt": "家庭零用錢管家刪除帳號指南",
+          "twitterTitle": "刪除帳號 — 家庭零用錢管家",
+          "twitterDescription": "在家庭零用錢管家 App 內刪除孩子檔案或完整家長帳號的步驟。",
+          "twitterImage": "https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg"
+        },
+        "en": {
+          "title": "Delete Account — Allowance Family",
+          "description": "Step-by-step instructions for deleting a child profile or your entire parent account inside Allowance Family.",
+          "ogTitle": "Delete Account — Allowance Family",
+          "ogDescription": "How to delete a child profile or your entire parent account inside Allowance Family.",
+          "ogImage": "https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg",
+          "ogImageAlt": "Allowance Family Delete Account Guide",
+          "twitterTitle": "Delete Account — Allowance Family",
+          "twitterDescription": "How to delete a child profile or your entire parent account inside Allowance Family.",
+          "twitterImage": "https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg"
+        }
+      }
+    },
+    {
+      "file": "guide/family-allowance-screen-time-setup/index.html",
+      "route": "/guide/family-allowance-screen-time-setup/",
+      "priority": "0.9",
+      "meta": {
+        "zh-hant": {
+          "title": "親子零用錢帳本與 Apple 螢幕時間兌換設定指南 — 家庭零用錢管家",
+          "description": "完整設定教學：如何建立親子家務獎勵規則、零用錢帳本，並搭配 Apple 家人共享設定螢幕時間兌換與自動核准時段。",
+          "ogTitle": "親子零用錢帳本與 Apple 螢幕時間兌換設定指南",
+          "ogDescription": "建立親子家務獎勵規則、零用錢帳本與 Apple 螢幕時間兌換的完整步驟指南。",
+          "ogImage": "https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg",
+          "ogImageAlt": "家庭零用錢管家親子約定與螢幕時間設定指南",
+          "twitterTitle": "親子零用錢帳本與 Apple 螢幕時間兌換設定指南",
+          "twitterDescription": "建立親子家務獎勵、零用錢帳本與 Apple 螢幕時間兌換的完整步驟。",
+          "twitterImage": "https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg"
+        },
+        "en": {
+          "title": "Family Allowance Ledger & Apple Screen Time Redemption Setup Guide — Allowance Family",
+          "description": "Step-by-step guide to setting up family chore rewards, an allowance ledger, and Apple Family Controls Screen Time redemption on iPhone and iPad.",
+          "ogTitle": "Family Allowance Ledger & Apple Screen Time Redemption Setup Guide",
+          "ogDescription": "Step-by-step guide to setting up family chore rewards, an allowance ledger, and Apple Family Controls Screen Time redemption.",
+          "ogImage": "https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg",
+          "ogImageAlt": "Allowance Family setup guide for chores and Screen Time",
+          "twitterTitle": "Family Allowance Ledger & Apple Screen Time Redemption Setup Guide",
+          "twitterDescription": "Set up family chore rewards, an allowance ledger, and Apple Screen Time redemption on iPhone and iPad.",
+          "twitterImage": "https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg"
+        }
+      }
+    }
+  ]
+}

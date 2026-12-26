@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="zh-Hant" data-title-zh="家庭零用錢管家 · Allowance Family" data-title-en="Allowance Family — Chores, Allowance & Screen Time">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>家庭零用錢管家 · Allowance Family</title>
+    <meta name="description" content="Allowance Family（家庭零用錢管家）協助家長與孩子管理零用錢、任務獎勵與螢幕時間兌換，支援 iPhone、iPhone Duo、iPad、Widget 與 iMessage。">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://pocketmoney.siangchi.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Allowance Family">
+    <meta property="og:title" content="家庭零用錢管家 · Allowance Family">
+    <meta property="og:description" content="把家務獎勵、零用錢帳本與 Apple 螢幕時間兌換變成清楚的親子約定，支援 iPhone、iPhone Duo、iPad、Widget 與 iMessage。">
+    <meta property="og:url" content="https://pocketmoney.siangchi.com/">
+    <meta property="og:image" content="https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg">
+    <meta property="og:image:width" content="1920">
+    <meta property="og:image:height" content="823">
+    <meta property="og:image:alt" content="Allowance Family 家庭零用錢管家主題橫幅">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Allowance Family — Chores, Allowance & Screen Time">
+    <meta name="twitter:description" content="Turn chores, allowance tracking, and Apple Family Controls Screen Time redemption into clear family agreements on iPhone, iPad, and iPhone Duo.">
+    <meta name="twitter:image" content="https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg">
+    <meta name="apple-itunes-app" content="app-id=6783416910">
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="apple-touch-icon" href="assets/images/app-icon.png">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://siangchi.com/#developer",
+          "name": "Willsbor",
+          "email": "mailto:support@siangchi.com",
+          "url": "https://siangchi.com/",
+          "sameAs": [
+            "https://siangchi.com/",
+            "https://pocketmoney.siangchi.com/",
+            "https://stashbox.siangchi.com/",
+            "https://photooffload.siangchi.com/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://pocketmoney.siangchi.com/#website",
+          "url": "https://pocketmoney.siangchi.com/",
+          "name": "家庭零用錢管家 · Allowance Family",
+          "alternateName": "Allowance Family",
+          "inLanguage": ["zh-Hant", "en"],
+          "publisher": { "@id": "https://siangchi.com/#developer" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://pocketmoney.siangchi.com/#app",
+          "name": "Allowance Family",
+          "alternateName": "家庭零用錢管家",
+          "softwareVersion": "1.6",
+          "operatingSystem": "iOS, iPadOS",
+          "applicationCategory": "LifestyleApplication",
+          "url": "https://pocketmoney.siangchi.com/",
+          "downloadUrl": "https://apps.apple.com/app/id6783416910",
+          "installUrl": "https://apps.apple.com/app/id6783416910",
+          "image": "https://pocketmoney.siangchi.com/assets/images/app-icon.png",
+          "screenshot": [
+            "https://pocketmoney.siangchi.com/assets/images/hero-banner.jpg",
+            "https://pocketmoney.siangchi.com/assets/images/zh-duo-dashboard.jpg",
+            "https://pocketmoney.siangchi.com/assets/images/zh-screen-time-parent.jpg"
+          ],
+          "inLanguage": ["zh-Hant", "en"],
+          "description": "Allowance Family helps parents and children manage chore rewards, allowance ledgers, and Apple Family Controls Screen Time redemption across iPhone, iPad, iPhone Duo, Home Screen Widgets, and iMessage.",
+          "featureList": [
+            "Shared parent-child allowance ledger with family code and PIN device binding",
+            "Apple Family Controls Screen Time redemption with per-minute rules and auto-approval schedules",
+            "Adaptive dual-pane layout on unfolded iPhone Duo and iPad",
+            "Home Screen Widgets and iMessage quick entry extension",
+            "No cross-app ad tracking and complete in-app account or child profile deletion"
+          ],
+          "author": { "@id": "https://siangchi.com/#developer" }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://pocketmoney.siangchi.com/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "家庭零用錢管家是銀行或真實金流支付 App 嗎？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "不是。家庭零用錢管家專為家庭日常約定、家務獎勵與零用錢紀錄設計，不涉及真實銀行帳戶、支付或金融投資服務。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does 1.6 Screen Time redemption work in Allowance Family?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Parent and child Apple Accounts must belong to the same Apple Family Sharing group. The parent enables Screen Time Management, authorizes Apple Family Controls on the child's device, selects managed apps, and links a per-minute allowance rule or free mode."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "如何在主畫面 Widget 與 iMessage 快速記帳或回報任務？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "在主 App 完成家長或小孩登入後，即可新增主畫面 Widget 即時查看餘額與待審核數，或在 Apple Messages 對話欄中直接送出記帳與任務回報。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Allowance Family track users for ads or allow full data deletion?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Allowance Family performs no cross-app ad tracking and does not sell user data. Parents can delete an individual child profile or their entire parent account directly inside the app."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+    <script>
+      try {
+        const queryLang = new URLSearchParams(window.location.search).get("lang");
+        const savedLanguage = localStorage.getItem("pocketmoneyfamily-language");
+        const lang = (queryLang === "en" || queryLang === "zh") ? queryLang : savedLanguage;
+        if (lang === "en" || lang === "zh") {
+          document.documentElement.dataset.lang = lang;
+          document.documentElement.lang = lang === "en" ? "en" : "zh-Hant";
+        }
+      } catch (_) {}
+    </script>
+    <link rel="stylesheet" href="assets/site.css">
+    <script src="assets/site.js" defer></script>
+  </head>
+  <body>
+    <div class="page">
+      <div class="shell">
+        <header class="topbar">
+          <a class="brand" href="./" aria-label="Allowance Family 首頁">
+            <img class="brand-icon" src="assets/images/app-icon.png" alt="Allowance Family App Icon" width="42" height="42">
+            <div class="brand-text">
+              <strong data-lang-block="zh">家庭零用錢管家</strong>
+              <strong data-lang-block="en">Allowance Family</strong>
+              <span data-lang-block="zh">Allowance Family · 親子零用錢與螢幕時間</span>
+              <span data-lang-block="en">Chores, Rewards &amp; Screen Time</span>
+            </div>
+          </a>
+          <div class="topbar-right">
+            <nav class="nav" aria-label="主要導覽">
+              <a href="privacy/" data-lang-block="zh">隱私權政策</a>
+              <a href="privacy-choices/" data-lang-block="zh">資料選擇權</a>
+              <a href="delete-account/" data-lang-block="zh">刪除帳號</a>
+              <a href="support/" data-lang-block="zh">支援</a>
+              <a href="privacy/" data-lang-block="en">Privacy Policy</a>
+              <a href="privacy-choices/" data-lang-block="en">Privacy Choices</a>
+              <a href="delete-account/" data-lang-block="en">Delete Account</a>
+              <a href="support/" data-lang-block="en">Support</a>
+            </nav>
+            <div class="lang-toggle" role="group" aria-label="Language switch">
+              <button type="button" data-lang-switch="zh">中文</button>
+              <button type="button" data-lang-switch="en">English</button>
+            </div>
+          </div>
+        </header>
+
+        <main>
+          <section class="landing-hero">
+            <div class="hero-header">
+              <div class="eyebrow" data-lang-block="zh">1.6 全新登場 · 螢幕時間兌換與 iPhone Duo 支援</div>
+              <div class="eyebrow" data-lang-block="en">New in 1.6 · Screen Time Redemption &amp; iPhone Duo</div>
+              <h1 data-lang-block="zh">把家務獎勵、零用錢與螢幕時間變成清楚的親子約定</h1>
+              <h1 data-lang-block="en">Turn chores, allowance, and Screen Time into clear family agreements</h1>
+              <p class="hero-lead" data-lang-block="zh">
+                家長設定規則與審核，孩子完成任務累積零用錢並依需要試算兌換螢幕時間。透明紀錄、即時同步，讓日常教養少一點爭執、多一點自主。
+              </p>
+              <p class="hero-lead" data-lang-block="en">
+                Parents set clear rules and review requests while kids earn allowance from daily tasks and redeem earned Screen Time transparently across iPhone, iPhone Duo, and iPad.
+              </p>
+              <div class="hero-actions" data-lang-block="zh">
+                <a class="button primary" href="https://apps.apple.com/app/id6783416910">前往 App Store 下載</a>
+                <a class="button secondary" href="#features">了解 1.6 功能</a>
+              </div>
+              <p data-lang-block="zh" style="margin-top: 10px; font-size: 0.88rem; opacity: 0.8;">提示：1.6 新版本目前於 App Store 審核中，上架後即可免費更新。</p>
+              <div class="hero-actions" data-lang-block="en">
+                <a class="button primary" href="https://apps.apple.com/app/id6783416910">Download on the App Store</a>
+                <a class="button secondary" href="#features">Explore 1.6 features</a>
+              </div>
+              <p data-lang-block="en" style="margin-top: 10px; font-size: 0.88rem; opacity: 0.8;">Note: Version 1.6 is currently in App Store review and will be available as a free update soon.</p>
+              <p class="language-note" data-lang-block="en">English view. Traditional Chinese is the primary language of this site.</p>
+            </div>
+
+            <div class="hero-banner-wrap">
+              <img src="assets/images/hero-banner.jpg" alt="Allowance Family 存錢罐、金幣與沙漏主題橫幅" width="1920" height="823">
+            </div>
+          </section>
+
+          <section id="features" class="feature-band">
+            <div class="feature-split">
+              <div class="feature-copy">
+                <div class="eyebrow" data-lang-block="zh">親子雙端透明帳本</div>
+                <div class="eyebrow" data-lang-block="en">Shared parent-child ledger</div>
+                <h2 data-lang-block="zh">一眼掌握每位孩子的餘額、規則與待審核項目</h2>
+                <h2 data-lang-block="en">Track balances, rules, and pending approvals at a glance</h2>
+                <p data-lang-block="zh">
+                  建立家庭群組並透過家庭代碼與 PIN 碼快速綁定小孩裝置。支援固定獎勵、分數區間、單位費率與臨時調整，每筆變動與結算歸零都有清楚依據。
+                </p>
+                <p data-lang-block="en">
+                  Create a family group and link child devices with a family code and PIN. Support fixed chores, score ranges, per-unit rates, flexible adjustments, and resumable batch settlements.
+                </p>
+                <ul class="feature-list" data-lang-block="zh">
+                  <li>支援多位孩子檔案，切換即時檢視未結算明細與待審核申請。</li>
+                  <li>在 iPhone Duo 展開與 iPad 畫面自動分欄，左邊切換總覽、右邊即時操作明細。</li>
+                  <li>專為家庭日常約定設計，非銀行、支付或金融投資服務。</li>
+                </ul>
+                <ul class="feature-list" data-lang-block="en">
+                  <li>Manage multiple child profiles with instant unsettled ledgers and approval queues.</li>
+                  <li>Adaptive dual-pane layout on unfolded iPhone Duo and iPad preserves your active child and review state.</li>
+                  <li>Built for everyday family routines—not a banking, payment, or investment service.</li>
+                </ul>
+              </div>
+              <div class="feature-media">
+                <div class="device-stage">
+                  <div class="shot-frame duo" data-lang-block="zh">
+                    <img src="assets/images/zh-duo-dashboard.jpg" alt="家庭零用錢管家 iPhone Duo 家長控制台雙區畫面">
+                  </div>
+                  <div class="shot-frame duo" data-lang-block="en">
+                    <img src="assets/images/en-duo-dashboard.jpg" alt="Allowance Family Parent Dashboard on iPhone Duo">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="feature-band">
+            <div class="feature-split reverse">
+              <div class="feature-copy">
+                <div class="eyebrow" data-lang-block="zh">1.6 核心新功能</div>
+                <div class="eyebrow" data-lang-block="en">New in 1.6</div>
+                <h2 data-lang-block="zh">螢幕時間兌換：用累積的零用錢換取受管理的使用時間</h2>
+                <h2 data-lang-block="en">Screen Time redemption powered by Apple Family Controls</h2>
+                <p data-lang-block="zh">
+                  整合 Apple Family Controls，家長可於小孩裝置選擇受限 App、綁定每分鐘扣款規則或免扣款模式，並彈性設定每週與臨時免確認時段。
+                </p>
+                <p data-lang-block="en">
+                  Parents select managed apps on a child's device, link a per-minute allowance rule or free mode, and set weekly or temporary auto-approval schedules.
+                </p>
+                <ul class="feature-list" data-lang-block="zh">
+                  <li>孩子申請前即可預覽預計扣款與核准後餘額，學會自行衡量時間價值。</li>
+                  <li>核准後由孩子主動按下開始，倒數結束系統自動恢復 App 限制。</li>
+                  <li>內建雙手機互動式教學，不用先設定權限就能一步步體驗完整流程。</li>
+                </ul>
+                <ul class="feature-list" data-lang-block="en">
+                  <li>Children preview the estimated deduction and remaining balance before submitting a request.</li>
+                  <li>Approved sessions start when the child is ready and automatically restore app shields when time is up.</li>
+                  <li>Built-in interactive tutorials let parents and children walk through the full workflow safely.</li>
+                </ul>
+              </div>
+              <div class="feature-media">
+                <div class="device-stage dark">
+                  <div class="shot-frame phone" data-lang-block="zh">
+                    <img src="assets/images/zh-screen-time-parent.jpg" alt="家長螢幕時間管理設定畫面">
+                  </div>
+                  <div class="shot-frame phone" data-lang-block="zh">
+                    <img src="assets/images/zh-screen-time-child.jpg" alt="小朋友螢幕時間分鐘兌換試算畫面">
+                  </div>
+                  <div class="shot-frame phone" data-lang-block="en">
+                    <img src="assets/images/en-screen-time-parent.jpg" alt="Parent Screen Time management settings">
+                  </div>
+                  <div class="shot-frame phone" data-lang-block="en">
+                    <img src="assets/images/en-screen-time-child.jpg" alt="Child Screen Time redemption preview">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="feature-band">
+            <div class="feature-split">
+              <div class="feature-copy">
+                <div class="eyebrow" data-lang-block="zh">多裝置與日常快速入口</div>
+                <div class="eyebrow" data-lang-block="en">Multi-device &amp; quick entry</div>
+                <h2 data-lang-block="zh">從主畫面 Widget、iMessage 到 iPhone Duo，隨時記錄不中斷</h2>
+                <h2 data-lang-block="en">Stay in flow across Widgets, iMessage, iPad, and iPhone Duo</h2>
+                <p data-lang-block="zh">
+                  不管是孩子在自己的裝置回報家事、家長在訊息裡順手記一筆，或是摺疊手機單手記錄，所有入口都維持清楚單純的角色邊界。
+                </p>
+                <p data-lang-block="en">
+                  Whether a child submits a completed chore, a parent logs an entry right inside Messages, or you fold and unfold iPhone Duo mid-task, every surface stays clear and in sync.
+                </p>
+              </div>
+              <div class="feature-media">
+                <div class="device-stage">
+                  <div class="shot-frame duo" data-lang-block="zh">
+                    <img src="assets/images/zh-duo-child.jpg" alt="小朋友端 iPhone Duo 餘額、螢幕時間入口與明細畫面">
+                  </div>
+                  <div class="shot-frame duo" data-lang-block="en">
+                    <img src="assets/images/en-duo-child.jpg" alt="Child Dashboard on iPhone Duo">
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="pillars-grid">
+              <article class="pillar-card">
+                <span class="pillar-tag" data-lang-block="zh">iPhone Duo &amp; iPad</span>
+                <span class="pillar-tag" data-lang-block="en">iPhone Duo &amp; iPad</span>
+                <h3 data-lang-block="zh">展開分區、闔上單手記</h3>
+                <h3 data-lang-block="en">Split unfolded, fast folded</h3>
+                <p data-lang-block="zh">展開與書本半開時左右分區顯示摘要與明細，開合或旋轉皆保留目前對象、審核進度與輸入草稿。</p>
+                <p data-lang-block="en">Unfolded and book modes show summary alongside activity, preserving your active child, reviews, and drafts across posture changes.</p>
+              </article>
+              <article class="pillar-card">
+                <span class="pillar-tag" data-lang-block="zh">Widget &amp; iMessage</span>
+                <span class="pillar-tag" data-lang-block="en">Widget &amp; iMessage</span>
+                <h3 data-lang-block="zh">日常最順手的快速入口</h3>
+                <h3 data-lang-block="en">Quick daily entry points</h3>
+                <p data-lang-block="zh">透過主畫面小工具一鍵查看餘額與待審核，或在 Messages 對話中直接送出記帳與任務回報（含日期時間選擇）。</p>
+                <p data-lang-block="en">Check balances and pending counts from Home Screen Widgets, or log entries and submit tasks with dates directly inside Messages.</p>
+              </article>
+              <article class="pillar-card">
+                <span class="pillar-tag" data-lang-block="zh">隱私與資料自主</span>
+                <span class="pillar-tag" data-lang-block="en">Privacy-first</span>
+                <h3 data-lang-block="zh">無跨 App 廣告追蹤</h3>
+                <h3 data-lang-block="en">No cross-app ad tracking</h3>
+                <p data-lang-block="zh">支援 Apple 與 Google 登入，並提供完整的 App 內帳號與孩子資料刪除流程，清楚揭露資料使用方式。</p>
+                <p data-lang-block="en">Sign in with Apple or Google, with transparent data disclosures and complete in-app account and child profile deletion.</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="section">
+            <div class="section-header" data-lang-block="zh">
+              <h2>公開資訊與支援文件</h2>
+              <p>隱私權政策、資料選擇權、帳號刪除說明與聯絡支援入口。</p>
+            </div>
+            <div class="section-header" data-lang-block="en">
+              <h2>Public information &amp; support</h2>
+              <p>Privacy policy, user data rights, account deletion steps, and contact details.</p>
+            </div>
+            <div class="grid four">
+              <a class="card card-link" href="privacy/">
+                <h3 data-lang-block="zh">隱私權政策</h3>
+                <h3 data-lang-block="en">Privacy Policy</h3>
+                <p data-lang-block="zh">說明家庭資料、螢幕時間權限、推播通知與雲端儲存處理方式。</p>
+                <p data-lang-block="en">How family records, Screen Time permissions, notifications, and cloud storage are handled.</p>
+                <span class="card-cta" data-lang-block="zh">閱讀政策 →</span>
+                <span class="card-cta" data-lang-block="en">Read policy →</span>
+              </a>
+              <a class="card card-link" href="privacy-choices/">
+                <h3 data-lang-block="zh">資料選擇權</h3>
+                <h3 data-lang-block="en">Privacy Choices</h3>
+                <p data-lang-block="zh">了解如何管理家庭資料、撤銷螢幕時間管理與提出刪除要求。</p>
+                <p data-lang-block="en">Manage family records, turn off Screen Time controls, and exercise deletion rights.</p>
+                <span class="card-cta" data-lang-block="zh">查看權利 →</span>
+                <span class="card-cta" data-lang-block="en">View rights →</span>
+              </a>
+              <a class="card card-link" href="delete-account/">
+                <h3 data-lang-block="zh">刪除帳號</h3>
+                <h3 data-lang-block="en">Delete Account</h3>
+                <p data-lang-block="zh">App 內刪除家長帳號或個別小孩資料的完整步驟與前置提醒。</p>
+                <p data-lang-block="en">Step-by-step instructions to delete a parent account or child profile in the app.</p>
+                <span class="card-cta" data-lang-block="zh">查看步驟 →</span>
+                <span class="card-cta" data-lang-block="en">View steps →</span>
+              </a>
+              <a class="card card-link" href="support/">
+                <h3 data-lang-block="zh">支援中心</h3>
+                <h3 data-lang-block="en">Support</h3>
+                <p data-lang-block="zh">1.6 螢幕時間設定、裝置綁定常見問題與客服聯絡信箱。</p>
+                <p data-lang-block="en">1.6 Screen Time setup, device binding FAQs, and support contact email.</p>
+                <span class="card-cta" data-lang-block="zh">取得協助 →</span>
+                <span class="card-cta" data-lang-block="en">Get help →</span>
+              </a>
+            </div>
+          </section>
+
+          <section id="faq" class="section">
+            <div class="section-header" data-lang-block="zh">
+              <h2>常見問題快速解答</h2>
+              <p>開始使用零用錢帳本與 1.6 螢幕時間兌換前最常問的 4 件事。</p>
+            </div>
+            <div class="section-header" data-lang-block="en">
+              <h2>Quick FAQ</h2>
+              <p>Common questions about family allowance tracking and 1.6 Screen Time redemption.</p>
+            </div>
+            <div class="faq-list">
+              <article class="faq-item">
+                <h3 data-lang-block="zh">這是銀行、電子錢包或真實金流服務嗎？</h3>
+                <h3 data-lang-block="en">Is Allowance Family a banking or real-money payment app?</h3>
+                <p data-lang-block="zh">不是。家庭零用錢管家專為親子日常約定、家務獎勵與零用錢紀錄設計，不涉及真實銀行帳戶、轉帳或支付交易。</p>
+                <p data-lang-block="en">No. Allowance Family is a household routine and allowance ledger designed for chores, rewards, and Screen Time agreements—not a bank or payment service.</p>
+              </article>
+              <article class="faq-item">
+                <h3 data-lang-block="zh">使用 1.6 螢幕時間兌換需要什麼前置條件？</h3>
+                <h3 data-lang-block="en">What is required to use 1.6 Screen Time redemption?</h3>
+                <p data-lang-block="zh">家長與孩子的 Apple 帳號需位於同一個 Apple 家人共享群組，並在家長端開啟管理後，於小孩裝置授權 Apple Family Controls 與選擇受限 App。</p>
+                <p data-lang-block="en">Parent and child Apple Accounts must be in the same Apple Family Sharing group. Enable management in Parent Mode, then authorize Apple Family Controls on the child's device.</p>
+              </article>
+              <article class="faq-item">
+                <h3 data-lang-block="zh">主畫面 Widget 與 iMessage 擴充功能怎麼用？</h3>
+                <h3 data-lang-block="en">How do Widgets and iMessage quick entry work?</h3>
+                <p data-lang-block="zh">於主 App 登入家長或小孩身分後，即可加入主畫面 Widget 即時查看餘額與待審核，或在 Messages 對話中直接記帳與回報家事。</p>
+                <p data-lang-block="en">After signing in via the main app, add the Home Screen Widget for live balances and pending counts, or use the Apple Messages extension to log entries and submit chores.</p>
+              </article>
+              <article class="faq-item">
+                <h3 data-lang-block="zh">會跨 App 追蹤或限制資料刪除嗎？</h3>
+                <h3 data-lang-block="en">Does the app track users across apps or lock in data?</h3>
+                <p data-lang-block="zh">不會。App 不進行跨 App 廣告追蹤、不出售資料，家長可隨時於 App 內完整刪除個別小孩檔案或整個家長帳號。</p>
+                <p data-lang-block="en">No. Allowance Family has no cross-app ad tracking, never sells user data, and supports full in-app deletion of individual child profiles or parent accounts.</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="section">
+            <div class="section-header" data-lang-block="zh">
+              <h2>更多 Willsbor 作品</h2>
+              <p>同樣以隱私優先打造的其他 Apple 生態獨立工具。</p>
+            </div>
+            <div class="section-header" data-lang-block="en">
+              <h2>More apps by Willsbor</h2>
+              <p>Privacy-first Apple ecosystem utilities crafted by the same indie developer.</p>
+            </div>
+            <div class="grid two">
+              <a class="card card-link" href="https://stashbox.siangchi.com/" data-cross-link="https://stashbox.siangchi.com/" rel="noopener">
+                <span class="pillar-tag">iPhone · iPad · iPhone Duo</span>
+                <h3 data-lang-block="zh">StashBox — 離線靈感圖庫</h3>
+                <h3 data-lang-block="en">StashBox — Offline Visual Inspiration Library</h3>
+                <p data-lang-block="zh">把設計參考、穿搭與截圖收進獨立空間，不再弄亂系統相簿。100% 裝置端離線處理，支援 AND / OR 多標籤、以圖找圖與個人 iCloud 同步。</p>
+                <p data-lang-block="en">Keep design references, outfits, and screenshots separate from Apple Photos with 100% on-device processing, AND/OR multi-tag search, and optional personal iCloud sync.</p>
+                <span class="card-cta" data-lang-block="zh">探索 StashBox →</span>
+                <span class="card-cta" data-lang-block="en">Explore StashBox →</span>
+              </a>
+              <a class="card card-link" href="https://photooffload.siangchi.com/" data-cross-link="https://photooffload.siangchi.com/" rel="noopener">
+                <span class="pillar-tag">macOS</span>
+                <h3 data-lang-block="zh">PhotoOffload — Mac 相簿安全分流</h3>
+                <h3 data-lang-block="en">PhotoOffload — Safe Mac Photos Offloader</h3>
+                <p data-lang-block="zh">找出 Apple Photos 中最佔空間的 4K 影片與舊活動照片，先寫入外接 SSD 或 NAS 並以 SHA-256 驗證完整性，再決定是否移出相簿。</p>
+                <p data-lang-block="en">Find large 4K videos and past events in Mac Apple Photos, export to an external SSD or NAS with SHA-256 verification, and decide what stays in Photos.</p>
+                <span class="card-cta" data-lang-block="zh">探索 PhotoOffload →</span>
+                <span class="card-cta" data-lang-block="en">Explore PhotoOffload →</span>
+              </a>
+            </div>
+          </section>
+        </main>
+
+        <footer class="footer">
+          <p data-lang-block="zh">© 2026 Allowance Family（家庭零用錢管家） · Willsbor · 版本：1.6 · 最後更新：2026-12-26。</p>
+          <p data-lang-block="en">© 2026 Allowance Family · Willsbor · Version 1.6 · Last updated: 2026-12-26.</p>
+          <p>
+            <a href="https://siangchi.com/" data-cross-link="https://siangchi.com/" rel="noopener">
+              <span data-lang-block="zh">更多 Willsbor 作品</span>
+              <span data-lang-block="en">More apps by Willsbor</span>
+            </a>：
+            <a href="https://stashbox.siangchi.com/" data-cross-link="https://stashbox.siangchi.com/" rel="noopener">StashBox</a>
+            ·
+            <a href="https://photooffload.siangchi.com/" data-cross-link="https://photooffload.siangchi.com/" rel="noopener">PhotoOffload</a>
+            ·
+            <a href="guide/family-allowance-screen-time-setup/" data-lang-block="zh">設定指南</a>
+            <a href="guide/family-allowance-screen-time-setup/?lang=en" data-lang-block="en">Setup Guide</a>
+            ·
+            <a href="llms.txt">llms.txt</a>
+          </p>
+          <p data-lang-block="zh">本網站內容可能會隨版本不定期更新，請以網站最新版本為準。</p>
+          <p data-lang-block="en">This site may be updated from time to time; please refer to the latest published version.</p>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>

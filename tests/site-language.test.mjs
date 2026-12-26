@@ -5,7 +5,7 @@ import vm from "node:vm";
 
 const script = fs.readFileSync(new URL("../assets/site.js", import.meta.url), "utf8");
 
-function runSiteScript({ search = "", storedLanguage = null } = {}) {
+function runSiteScript({ locale = "en", pathname = "/en/support/", search = "" } = {}) {
   const listeners = new Map();
   const switchButtons = [
     {
@@ -31,7 +31,7 @@ function runSiteScript({ search = "", storedLanguage = null } = {}) {
   ];
   const crossLinks = [
     {
-      attributes: { "data-cross-link": "https://stashbox.siangchi.com/", href: "https://stashbox.siangchi.com/" },
+      attributes: { href: `https://stashbox.siangchi.com/${locale}/` },
       getAttribute(name) {
         return this.attributes[name] ?? null;
       },
@@ -39,8 +39,10 @@ function runSiteScript({ search = "", storedLanguage = null } = {}) {
         this.attributes[name] = value;
       },
     },
+  ];
+  const appStoreLinks = [
     {
-      attributes: { "data-cross-link": "https://photooffload.siangchi.com/", href: "https://photooffload.siangchi.com/" },
+      attributes: { href: "https://apps.apple.com/app/id6783416910?pt=123456&mt=8" },
       getAttribute(name) {
         return this.attributes[name] ?? null;
       },
@@ -50,41 +52,34 @@ function runSiteScript({ search = "", storedLanguage = null } = {}) {
     },
   ];
   const storage = new Map();
-  if (storedLanguage !== null) {
-    storage.set("pocketmoneyfamily-language", storedLanguage);
-  }
+  const session = new Map();
+  const locationObj = { pathname, search, href: `https://pocketmoney.siangchi.com${pathname}${search}` };
+
   const context = {
+    URL,
     URLSearchParams,
     window: {
-      location: { search },
+      location: locationObj,
       localStorage: {
-        getItem(key) {
-          return storage.get(key) ?? null;
-        },
-        setItem(key, value) {
-          storage.set(key, value);
-        },
+        getItem: (k) => storage.get(k) ?? null,
+        setItem: (k, v) => storage.set(k, v),
+      },
+      sessionStorage: {
+        getItem: (k) => session.get(k) ?? null,
+        setItem: (k, v) => session.set(k, v),
       },
     },
     document: {
-      title: "",
       documentElement: {
-        dataset: {
-          titleZh: "家庭零用錢管家 · Allowance Family",
-          titleEn: "Allowance Family — Chores, Allowance & Screen Time",
-        },
-        lang: "",
+        dataset: { locale },
       },
       addEventListener(event, handler) {
         listeners.set(event, handler);
       },
       querySelectorAll(selector) {
-        if (selector === "[data-lang-switch]") {
-          return switchButtons;
-        }
-        if (selector === "[data-cross-link]") {
-          return crossLinks;
-        }
+        if (selector === "[data-lang-switch]") return switchButtons;
+        if (selector === "[data-cross-link], [data-lang-link]") return crossLinks;
+        if (selector === 'a[href*="apps.apple.com"]') return appStoreLinks;
         return [];
       },
     },
@@ -94,36 +89,42 @@ function runSiteScript({ search = "", storedLanguage = null } = {}) {
   listeners.get("DOMContentLoaded")();
 
   return {
-    document: context.document,
-    documentElement: context.document.documentElement,
     switchButtons,
     crossLinks,
-    storedLanguage: storage.get("pocketmoneyfamily-language"),
+    appStoreLinks,
+    location: locationObj,
+    storedLocale: storage.get("pocketmoneyfamily_locale"),
   };
 }
 
-test("query string language takes priority over stored language", () => {
-  const result = runSiteScript({ search: "?lang=en", storedLanguage: "zh" });
+test("marks active language switch button and navigates to alternate locale path while preserving UTMs", () => {
+  const result = runSiteScript({
+    locale: "en",
+    pathname: "/en/support/",
+    search: "?utm_source=x&utm_campaign=launch",
+  });
 
-  assert.equal(result.documentElement.dataset.lang, "en");
-  assert.equal(result.documentElement.lang, "en");
-  assert.equal(result.document.title, "Allowance Family — Chores, Allowance & Screen Time");
-  assert.equal(result.storedLanguage, "en");
+  assert.equal(result.storedLocale, "en");
+  assert.equal(result.switchButtons[0].attributes["aria-pressed"], "false");
   assert.equal(result.switchButtons[1].attributes["aria-pressed"], "true");
-  assert.equal(result.crossLinks[0].attributes.href, "https://stashbox.siangchi.com/?lang=en");
-  assert.equal(result.crossLinks[1].attributes.href, "https://photooffload.siangchi.com/?lang=en");
+  assert.equal(
+    result.crossLinks[0].attributes.href,
+    "https://stashbox.siangchi.com/en/?utm_source=x&utm_campaign=launch"
+  );
+
+  result.switchButtons[0].onclick();
+  assert.equal(result.location.href, "/zh-hant/support/?utm_source=x&utm_campaign=launch");
 });
 
-test("stored language is used when query string is absent", () => {
-  const result = runSiteScript({ storedLanguage: "en" });
+test("appends App Store campaign token (ct) from UTM source when pt parameter is present", () => {
+  const result = runSiteScript({
+    locale: "zh-hant",
+    pathname: "/zh-hant/",
+    search: "?utm_source=threads&utm_campaign=pocketmoney",
+  });
 
-  assert.equal(result.documentElement.dataset.lang, "en");
-  assert.equal(result.documentElement.lang, "en");
-});
-
-test("unsupported query string falls back to stored language", () => {
-  const result = runSiteScript({ search: "?lang=ja", storedLanguage: "en" });
-
-  assert.equal(result.documentElement.dataset.lang, "en");
-  assert.equal(result.documentElement.lang, "en");
+  assert.equal(
+    result.appStoreLinks[0].attributes.href,
+    "https://apps.apple.com/app/id6783416910?pt=123456&mt=8&ct=social_threads_pocketmoney"
+  );
 });

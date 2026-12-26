@@ -4,14 +4,15 @@
 > 家庭零用錢管家（Allowance Family）協助家長與孩子建立清楚的親子約定：管理家務獎勵、零用錢帳本與 Apple 螢幕時間兌換，支援 iPhone、iPad、iPhone Duo、主畫面 Widget 與 iMessage 快速記帳。
 
 ## Canonical Links
-- Official Website: https://pocketmoney.siangchi.com/
-- Setup Guide: https://pocketmoney.siangchi.com/guide/family-allowance-screen-time-setup/
-- Support & FAQ: https://pocketmoney.siangchi.com/support/
-- Privacy Policy: https://pocketmoney.siangchi.com/privacy/
-- Privacy Choices: https://pocketmoney.siangchi.com/privacy-choices/
-- Delete Account Guide: https://pocketmoney.siangchi.com/delete-account/
+- Official Website (English): https://pocketmoney.siangchi.com/en/
+- Official Website (Traditional Chinese / 繁體中文): https://pocketmoney.siangchi.com/zh-hant/
+- Setup Guide: https://pocketmoney.siangchi.com/en/guide/family-allowance-screen-time-setup/
+- Support & FAQ: https://pocketmoney.siangchi.com/en/support/
+- Privacy Policy: https://pocketmoney.siangchi.com/en/privacy/
+- Privacy Choices: https://pocketmoney.siangchi.com/en/privacy-choices/
+- Delete Account Guide: https://pocketmoney.siangchi.com/en/delete-account/
 - App Store: https://apps.apple.com/app/id6783416910
-- Developer Homepage: https://siangchi.com/
+- Developer Homepage: https://siangchi.com/en/
 - Contact: support@siangchi.com
 
 ## Core Facts

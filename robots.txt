@@ -1,19 +1,37 @@
 User-agent: *
 Allow: /
+Disallow: /src/
+Disallow: /scripts/
+Disallow: /tests/
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /src/
+Disallow: /scripts/
+Disallow: /tests/
 
 User-agent: GPTBot
 Allow: /
+Disallow: /src/
+Disallow: /scripts/
+Disallow: /tests/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /src/
+Disallow: /scripts/
+Disallow: /tests/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /src/
+Disallow: /scripts/
+Disallow: /tests/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /src/
+Disallow: /scripts/
+Disallow: /tests/
 
 Sitemap: https://pocketmoney.siangchi.com/sitemap.xml
